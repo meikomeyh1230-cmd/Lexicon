@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lexicon</title>
+  <meta name="description" content="英単語学習をゲーム化したWebアプリ">
+  <meta name="theme-color" content="#2b50d8">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Lexicon">
+  <meta name="application-name" content="Lexicon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,800&display=swap">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/training.css">
+  <link rel="stylesheet" href="css/rewards.css">
+  <link rel="stylesheet" href="css/effects.css">
+</head>
+<body data-theme="default" class="bare">
+  <script>
+    // 前回装備したテーマを先に反映して、読み込み時のちらつきを防ぐ
+    try {
+      var c = JSON.parse(localStorage.getItem("lexicon-theme-cache") || "null");
+      if (c) {
+        document.body.setAttribute("data-theme", c.theme || "default");
+        var m = { bg: "--bg", surface: "--surface", surfaceAlt: "--surface-alt", text: "--text", muted: "--muted", accent: "--accent", accentText: "--accent-text", border: "--border" };
+        for (var k in m) { if (c.colors && c.colors[k]) document.body.style.setProperty(m[k], c.colors[k]); }
+      }
+    } catch (e) {}
+  </script>
+
+  <nav id="nav" aria-label="メインメニュー" hidden></nav>
+  <div class="page">
+    <header id="topbar" hidden>
+      <h1 id="page-title"></h1>
+      <a id="top-ticket-link" href="#/gacha" aria-label="チケット枚数。チケットへ"><strong id="top-tickets">0</strong>枚</a>
+    </header>
+    <main id="main"></main>
+  </div>
+  <p id="splash">読み込んでいます…</p>
+  <noscript>このアプリを使うには JavaScript を有効にしてください。</noscript>
+  <div id="toasts"></div>
+
+  <!-- 定期考査対策の問題データ（data/ にファイルを足したら、ここにも1行足す） -->
+  <script>window.LESSONS = []; window.LOGIC = [];</script>
+  <script src="data/communication/lesson4-section1.js"></script>
+  <script src="data/communication/lesson4-section2.js"></script>
+  <script src="data/communication/lesson4-section3.js"></script>
+  <script src="data/communication/lesson4-section4.js"></script>
+  <script src="data/communication/lesson5-section1.js"></script>
+  <script src="data/communication/lesson5-section2.js"></script>
+  <script src="data/communication/lesson5-section3.js"></script>
+  <script src="data/communication/lesson5-section4.js"></script>
+  <script src="data/communication/lesson6-section1.js"></script>
+  <script src="data/communication/lesson6-section2.js"></script>
+  <script src="data/communication/lesson6-section3.js"></script>
+  <script src="data/communication/lesson6-section4.js"></script>
+  <script src="data/logic/lesson01.js"></script>
+  <script src="data/logic/lesson02.js"></script>
+  <script src="data/logic/lesson03.js"></script>
+  <script src="data/logic/lesson04.js"></script>
+  <script src="data/logic/lesson05.js"></script>
+  <script src="data/logic/lesson06.js"></script>
+  <script src="data/logic/lesson07.js"></script>
+  <script src="data/logic/lesson08.js"></script>
+  <script src="data/logic/lesson09.js"></script>
+  <script src="data/logic/lesson10.js"></script>
+  <script src="data/logic/lesson11.js"></script>
+  <script src="data/logic/lesson12.js"></script>
+  <script src="data/logic/lesson13.js"></script>
+  <script src="data/logic/lesson14.js"></script>
+  <script src="data/logic/lesson15.js"></script>
+  <script src="data/logic/lesson16.js"></script>
+  <script src="data/logic/lesson17.js"></script>
+  <script src="data/logic/lesson18.js"></script>
+  <script src="data/logic/lesson19.js"></script>
+  <script src="data/logic/lesson20.js"></script>
+  <script src="data/logic/lesson21.js"></script>
+  <script src="data/logic/lesson22.js"></script>
+  <script src="data/logic/lesson23.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js" defer></script>
+
+  <script type="module" src="js/main.js"></script>
+  <script>
+    // PWA: Service Worker 登録（同一オリジンの静的ファイルのみ・ネットワーク優先）
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("sw.js").catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
