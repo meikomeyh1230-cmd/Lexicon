@@ -195,11 +195,6 @@
     "mode": "choice"
   },
   {
-    "en": "arrive",
-    "ja": "到着する",
-    "mode": "spell"
-  },
-  {
     "en": "artificial",
     "ja": "人工の",
     "mode": "spell"
@@ -360,11 +355,6 @@
     "mode": "spell"
   },
   {
-    "en": "bear",
-    "ja": "耐える",
-    "mode": "choice"
-  },
-  {
     "en": "behalf",
     "ja": "〜の側に立って",
     "mode": "spell"
@@ -393,11 +383,6 @@
     "en": "benefit",
     "ja": "利益",
     "mode": "spell"
-  },
-  {
-    "en": "beside",
-    "ja": "〜の隣に",
-    "mode": "choice"
   },
   {
     "en": "besides",
@@ -445,11 +430,6 @@
     "mode": "spell"
   },
   {
-    "en": "blank",
-    "ja": "空白の",
-    "mode": "choice"
-  },
-  {
     "en": "blast",
     "ja": "爆発",
     "mode": "spell"
@@ -468,21 +448,6 @@
     "en": "blind",
     "ja": "目の見えない",
     "mode": "choice"
-  },
-  {
-    "en": "block",
-    "ja": "妨げる",
-    "mode": "spell"
-  },
-  {
-    "en": "blow",
-    "ja": "吹く",
-    "mode": "choice"
-  },
-  {
-    "en": "board",
-    "ja": "委員会",
-    "mode": "spell"
   },
   {
     "en": "bold",
@@ -505,29 +470,14 @@
     "mode": "spell"
   },
   {
-    "en": "borrow",
-    "ja": "借りる",
-    "mode": "choice"
-  },
-  {
     "en": "bother",
     "ja": "悩ます",
     "mode": "choice"
   },
   {
-    "en": "bottom",
-    "ja": "底",
-    "mode": "spell"
-  },
-  {
     "en": "bounce",
     "ja": "跳ね返る",
     "mode": "choice"
-  },
-  {
-    "en": "brain",
-    "ja": "脳",
-    "mode": "spell"
   },
   {
     "en": "branch",
@@ -555,11 +505,6 @@
     "mode": "spell"
   },
   {
-    "en": "breathe",
-    "ja": "呼吸する",
-    "mode": "spell"
-  },
-  {
     "en": "breeze",
     "ja": "そよ風",
     "mode": "choice"
@@ -568,11 +513,6 @@
     "en": "bribe",
     "ja": "賄賂",
     "mode": "spell"
-  },
-  {
-    "en": "bridge",
-    "ja": "橋",
-    "mode": "choice"
   },
   {
     "en": "brief",
@@ -620,11 +560,6 @@
     "mode": "choice"
   },
   {
-    "en": "business",
-    "ja": "仕事",
-    "mode": "spell"
-  },
-  {
     "en": "calculate",
     "ja": "計算する",
     "mode": "choice"
@@ -637,11 +572,6 @@
   {
     "en": "calm",
     "ja": "穏やかな",
-    "mode": "choice"
-  },
-  {
-    "en": "camera",
-    "ja": "カメラ",
     "mode": "choice"
   },
   {
@@ -685,28 +615,8 @@
     "mode": "choice"
   },
   {
-    "en": "care",
-    "ja": "世話、注意",
-    "mode": "choice"
-  },
-  {
     "en": "career",
     "ja": "職業、経歴",
-    "mode": "choice"
-  },
-  {
-    "en": "careful",
-    "ja": "注意深い",
-    "mode": "choice"
-  },
-  {
-    "en": "carry",
-    "ja": "運ぶ",
-    "mode": "choice"
-  },
-  {
-    "en": "case",
-    "ja": "場合、事件",
     "mode": "choice"
   },
   {
@@ -725,11 +635,6 @@
     "mode": "choice"
   },
   {
-    "en": "catch",
-    "ja": "捕まえる",
-    "mode": "choice"
-  },
-  {
     "en": "cause",
     "ja": "原因、引き起こす",
     "mode": "choice"
@@ -738,11 +643,6 @@
     "en": "ceiling",
     "ja": "天井",
     "mode": "choice"
-  },
-  {
-    "en": "celebrate",
-    "ja": "祝う",
-    "mode": "spell"
   },
   {
     "en": "center",
@@ -780,28 +680,13 @@
     "mode": "choice"
   },
   {
-    "en": "change",
-    "ja": "変える、変化",
-    "mode": "choice"
-  },
-  {
     "en": "chapter",
     "ja": "章",
     "mode": "choice"
   },
   {
-    "en": "character",
-    "ja": "性格、登場人物",
-    "mode": "choice"
-  },
-  {
     "en": "charge",
     "ja": "料金、請求する",
-    "mode": "choice"
-  },
-  {
-    "en": "check",
-    "ja": "調べる、確認する",
     "mode": "choice"
   },
   {
@@ -815,11 +700,6 @@
     "mode": "choice"
   },
   {
-    "en": "choose",
-    "ja": "選ぶ",
-    "mode": "choice"
-  },
-  {
     "en": "citizen",
     "ja": "市民",
     "mode": "choice"
@@ -830,33 +710,8 @@
     "mode": "choice"
   },
   {
-    "en": "clever",
-    "ja": "賢い",
-    "mode": "spell"
-  },
-  {
     "en": "climate",
     "ja": "気候",
-    "mode": "choice"
-  },
-  {
-    "en": "close",
-    "ja": "閉じる、近い",
-    "mode": "choice"
-  },
-  {
-    "en": "collect",
-    "ja": "集める",
-    "mode": "spell"
-  },
-  {
-    "en": "college",
-    "ja": "大学",
-    "mode": "choice"
-  },
-  {
-    "en": "color",
-    "ja": "色",
     "mode": "choice"
   },
   {
@@ -955,21 +810,6 @@
     "mode": "choice"
   },
   {
-    "en": "cook",
-    "ja": "料理する",
-    "mode": "choice"
-  },
-  {
-    "en": "copy",
-    "ja": "写す、コピーする",
-    "mode": "choice"
-  },
-  {
-    "en": "correct",
-    "ja": "正しい、訂正する",
-    "mode": "choice"
-  },
-  {
     "en": "cost",
     "ja": "費用、かかる",
     "mode": "choice"
@@ -980,18 +820,8 @@
     "mode": "choice"
   },
   {
-    "en": "course",
-    "ja": "課程、コース",
-    "mode": "choice"
-  },
-  {
     "en": "create",
     "ja": "創造する",
-    "mode": "choice"
-  },
-  {
-    "en": "culture",
-    "ja": "文化",
     "mode": "choice"
   },
   {
@@ -1025,28 +855,8 @@
     "mode": "choice"
   },
   {
-    "en": "dance",
-    "ja": "踊る",
-    "mode": "choice"
-  },
-  {
     "en": "danger",
     "ja": "危険",
-    "mode": "choice"
-  },
-  {
-    "en": "dark",
-    "ja": "暗い",
-    "mode": "choice"
-  },
-  {
-    "en": "date",
-    "ja": "日付",
-    "mode": "choice"
-  },
-  {
-    "en": "daughter",
-    "ja": "娘",
     "mode": "choice"
   },
   {
@@ -1185,11 +995,6 @@
     "mode": "choice"
   },
   {
-    "en": "describe",
-    "ja": "描写する",
-    "mode": "spell"
-  },
-  {
     "en": "desert",
     "ja": "砂漠",
     "mode": "choice"
@@ -1200,18 +1005,8 @@
     "mode": "choice"
   },
   {
-    "en": "design",
-    "ja": "設計する",
-    "mode": "choice"
-  },
-  {
     "en": "desire",
     "ja": "願望",
-    "mode": "choice"
-  },
-  {
-    "en": "desk",
-    "ja": "机",
     "mode": "choice"
   },
   {
@@ -1265,21 +1060,6 @@
     "mode": "choice"
   },
   {
-    "en": "different",
-    "ja": "違う",
-    "mode": "choice"
-  },
-  {
-    "en": "difficult",
-    "ja": "難しい",
-    "mode": "choice"
-  },
-  {
-    "en": "dinner",
-    "ja": "夕食",
-    "mode": "choice"
-  },
-  {
     "en": "direct",
     "ja": "直接の",
     "mode": "choice"
@@ -1295,11 +1075,6 @@
     "mode": "choice"
   },
   {
-    "en": "discuss",
-    "ja": "議論する",
-    "mode": "spell"
-  },
-  {
     "en": "distance",
     "ja": "距離",
     "mode": "choice"
@@ -1310,53 +1085,13 @@
     "mode": "choice"
   },
   {
-    "en": "doctor",
-    "ja": "医者",
-    "mode": "choice"
-  },
-  {
-    "en": "door",
-    "ja": "ドア",
-    "mode": "choice"
-  },
-  {
     "en": "double",
     "ja": "二倍の",
     "mode": "choice"
   },
   {
-    "en": "down",
-    "ja": "下へ",
-    "mode": "choice"
-  },
-  {
-    "en": "dream",
-    "ja": "夢",
-    "mode": "choice"
-  },
-  {
-    "en": "dress",
-    "ja": "服、着る",
-    "mode": "choice"
-  },
-  {
-    "en": "drink",
-    "ja": "飲む",
-    "mode": "choice"
-  },
-  {
     "en": "drive",
     "ja": "運転する",
-    "mode": "choice"
-  },
-  {
-    "en": "drop",
-    "ja": "落とす",
-    "mode": "choice"
-  },
-  {
-    "en": "dry",
-    "ja": "乾いた",
     "mode": "choice"
   },
   {
@@ -1378,16 +1113,6 @@
     "en": "eagle",
     "ja": "鷲",
     "mode": "spell"
-  },
-  {
-    "en": "ear",
-    "ja": "耳",
-    "mode": "spell"
-  },
-  {
-    "en": "early",
-    "ja": "早い",
-    "mode": "choice"
   },
   {
     "en": "earn",
@@ -1415,16 +1140,6 @@
     "mode": "spell"
   },
   {
-    "en": "easy",
-    "ja": "簡単な",
-    "mode": "spell"
-  },
-  {
-    "en": "eat",
-    "ja": "食べる",
-    "mode": "spell"
-  },
-  {
     "en": "edge",
     "ja": "端、へり",
     "mode": "spell"
@@ -1442,26 +1157,6 @@
   {
     "en": "effort",
     "ja": "努力",
-    "mode": "spell"
-  },
-  {
-    "en": "egg",
-    "ja": "卵",
-    "mode": "spell"
-  },
-  {
-    "en": "eight",
-    "ja": "8",
-    "mode": "spell"
-  },
-  {
-    "en": "either",
-    "ja": "どちらか一方",
-    "mode": "spell"
-  },
-  {
-    "en": "elder",
-    "ja": "年上の",
     "mode": "spell"
   },
   {
@@ -1485,16 +1180,6 @@
     "mode": "spell"
   },
   {
-    "en": "else",
-    "ja": "その他",
-    "mode": "spell"
-  },
-  {
-    "en": "email",
-    "ja": "メール",
-    "mode": "spell"
-  },
-  {
     "en": "emergency",
     "ja": "緊急事態",
     "mode": "spell"
@@ -1507,11 +1192,6 @@
   {
     "en": "encourage",
     "ja": "励ます",
-    "mode": "spell"
-  },
-  {
-    "en": "end",
-    "ja": "終わり",
     "mode": "spell"
   },
   {
@@ -1532,11 +1212,6 @@
   {
     "en": "engine",
     "ja": "エンジン",
-    "mode": "spell"
-  },
-  {
-    "en": "enjoy",
-    "ja": "楽しむ",
     "mode": "spell"
   },
   {
@@ -1615,21 +1290,6 @@
     "mode": "spell"
   },
   {
-    "en": "evening",
-    "ja": "夕方",
-    "mode": "spell"
-  },
-  {
-    "en": "event",
-    "ja": "出来事",
-    "mode": "spell"
-  },
-  {
-    "en": "every",
-    "ja": "すべての",
-    "mode": "spell"
-  },
-  {
     "en": "evidence",
     "ja": "証拠",
     "mode": "spell"
@@ -1650,16 +1310,6 @@
     "mode": "choice"
   },
   {
-    "en": "example",
-    "ja": "例",
-    "mode": "spell"
-  },
-  {
-    "en": "excellent",
-    "ja": "すばらしい",
-    "mode": "spell"
-  },
-  {
     "en": "except",
     "ja": "～を除いて",
     "mode": "spell"
@@ -1673,16 +1323,6 @@
     "en": "excite",
     "ja": "興奮させる",
     "mode": "choice"
-  },
-  {
-    "en": "excited",
-    "ja": "興奮した",
-    "mode": "spell"
-  },
-  {
-    "en": "exercise",
-    "ja": "運動",
-    "mode": "spell"
   },
   {
     "en": "exist",
@@ -1730,23 +1370,8 @@
     "mode": "spell"
   },
   {
-    "en": "eye",
-    "ja": "目",
-    "mode": "spell"
-  },
-  {
-    "en": "face",
-    "ja": "顔",
-    "mode": "spell"
-  },
-  {
     "en": "fact",
     "ja": "事実",
-    "mode": "spell"
-  },
-  {
-    "en": "factory",
-    "ja": "工場",
     "mode": "spell"
   },
   {
@@ -1755,48 +1380,13 @@
     "mode": "spell"
   },
   {
-    "en": "fair",
-    "ja": "公平な",
-    "mode": "spell"
-  },
-  {
     "en": "fall",
     "ja": "落ちる",
     "mode": "spell"
   },
   {
-    "en": "false",
-    "ja": "間違った",
-    "mode": "spell"
-  },
-  {
-    "en": "family",
-    "ja": "家族",
-    "mode": "spell"
-  },
-  {
-    "en": "famous",
-    "ja": "有名な",
-    "mode": "spell"
-  },
-  {
     "en": "far",
     "ja": "遠い",
-    "mode": "spell"
-  },
-  {
-    "en": "farm",
-    "ja": "農場",
-    "mode": "spell"
-  },
-  {
-    "en": "fast",
-    "ja": "速い",
-    "mode": "spell"
-  },
-  {
-    "en": "father",
-    "ja": "父",
     "mode": "spell"
   },
   {
@@ -1810,38 +1400,8 @@
     "mode": "spell"
   },
   {
-    "en": "February",
-    "ja": "2月",
-    "mode": "spell"
-  },
-  {
-    "en": "feed",
-    "ja": "餌を与える",
-    "mode": "spell"
-  },
-  {
-    "en": "feel",
-    "ja": "感じる",
-    "mode": "spell"
-  },
-  {
-    "en": "festival",
-    "ja": "祭り",
-    "mode": "spell"
-  },
-  {
     "en": "few",
     "ja": "少しの",
-    "mode": "spell"
-  },
-  {
-    "en": "field",
-    "ja": "畑",
-    "mode": "spell"
-  },
-  {
-    "en": "fifteen",
-    "ja": "15",
     "mode": "spell"
   },
   {
@@ -1850,28 +1410,8 @@
     "mode": "spell"
   },
   {
-    "en": "fifty",
-    "ja": "50",
-    "mode": "spell"
-  },
-  {
-    "en": "fight",
-    "ja": "戦う",
-    "mode": "spell"
-  },
-  {
     "en": "figure",
     "ja": "数字",
-    "mode": "spell"
-  },
-  {
-    "en": "file",
-    "ja": "ファイル",
-    "mode": "spell"
-  },
-  {
-    "en": "fill",
-    "ja": "満たす",
     "mode": "spell"
   },
   {
@@ -1885,43 +1425,8 @@
     "mode": "spell"
   },
   {
-    "en": "find",
-    "ja": "見つける",
-    "mode": "spell"
-  },
-  {
-    "en": "fine",
-    "ja": "元気な",
-    "mode": "spell"
-  },
-  {
     "en": "finger",
     "ja": "指",
-    "mode": "spell"
-  },
-  {
-    "en": "finish",
-    "ja": "終える",
-    "mode": "spell"
-  },
-  {
-    "en": "fire",
-    "ja": "火",
-    "mode": "spell"
-  },
-  {
-    "en": "first",
-    "ja": "最初の",
-    "mode": "spell"
-  },
-  {
-    "en": "fish",
-    "ja": "魚",
-    "mode": "spell"
-  },
-  {
-    "en": "five",
-    "ja": "5",
     "mode": "spell"
   },
   {
@@ -1930,28 +1435,8 @@
     "mode": "spell"
   },
   {
-    "en": "flag",
-    "ja": "旗",
-    "mode": "spell"
-  },
-  {
-    "en": "flat",
-    "ja": "平らな",
-    "mode": "spell"
-  },
-  {
     "en": "flight",
     "ja": "飛行",
-    "mode": "spell"
-  },
-  {
-    "en": "floor",
-    "ja": "床",
-    "mode": "spell"
-  },
-  {
-    "en": "flower",
-    "ja": "花",
     "mode": "spell"
   },
   {
@@ -1960,28 +1445,13 @@
     "mode": "spell"
   },
   {
-    "en": "fly",
-    "ja": "飛ぶ",
-    "mode": "spell"
-  },
-  {
     "en": "follow",
     "ja": "従う",
     "mode": "spell"
   },
   {
-    "en": "food",
-    "ja": "食べ物",
-    "mode": "spell"
-  },
-  {
     "en": "foot",
     "ja": "足",
-    "mode": "spell"
-  },
-  {
-    "en": "for",
-    "ja": "～のために",
     "mode": "spell"
   },
   {
@@ -1995,23 +1465,8 @@
     "mode": "spell"
   },
   {
-    "en": "forget",
-    "ja": "忘れる",
-    "mode": "spell"
-  },
-  {
     "en": "fork",
     "ja": "フォーク",
-    "mode": "spell"
-  },
-  {
-    "en": "form",
-    "ja": "形",
-    "mode": "spell"
-  },
-  {
-    "en": "forty",
-    "ja": "40",
     "mode": "spell"
   },
   {
@@ -2020,24 +1475,9 @@
     "mode": "spell"
   },
   {
-    "en": "four",
-    "ja": "4",
-    "mode": "spell"
-  },
-  {
-    "en": "fourteen",
-    "ja": "14",
-    "mode": "spell"
-  },
-  {
     "en": "fragile",
     "ja": "壊れやすい",
     "mode": "choice"
-  },
-  {
-    "en": "free",
-    "ja": "自由な",
-    "mode": "spell"
   },
   {
     "en": "fresh",
@@ -2045,18 +1485,8 @@
     "mode": "spell"
   },
   {
-    "en": "friend",
-    "ja": "友達",
-    "mode": "spell"
-  },
-  {
     "en": "gain",
     "ja": "得る",
-    "mode": "spell"
-  },
-  {
-    "en": "game",
-    "ja": "ゲーム",
     "mode": "spell"
   },
   {
@@ -2067,16 +1497,6 @@
   {
     "en": "garage",
     "ja": "車庫",
-    "mode": "spell"
-  },
-  {
-    "en": "garbage",
-    "ja": "ごみ",
-    "mode": "spell"
-  },
-  {
-    "en": "garden",
-    "ja": "庭",
     "mode": "spell"
   },
   {
@@ -2125,38 +1545,8 @@
     "mode": "spell"
   },
   {
-    "en": "ghost",
-    "ja": "お化け",
-    "mode": "spell"
-  },
-  {
     "en": "giant",
     "ja": "巨大な",
-    "mode": "spell"
-  },
-  {
-    "en": "gift",
-    "ja": "贈り物",
-    "mode": "spell"
-  },
-  {
-    "en": "girl",
-    "ja": "女の子",
-    "mode": "spell"
-  },
-  {
-    "en": "give",
-    "ja": "与える",
-    "mode": "spell"
-  },
-  {
-    "en": "glad",
-    "ja": "うれしい",
-    "mode": "spell"
-  },
-  {
-    "en": "glass",
-    "ja": "ガラス",
     "mode": "spell"
   },
   {
@@ -2185,38 +1575,13 @@
     "mode": "spell"
   },
   {
-    "en": "go",
-    "ja": "行く",
-    "mode": "spell"
-  },
-  {
-    "en": "goal",
-    "ja": "目標",
-    "mode": "spell"
-  },
-  {
     "en": "goat",
     "ja": "ヤギ",
     "mode": "spell"
   },
   {
-    "en": "gold",
-    "ja": "金",
-    "mode": "spell"
-  },
-  {
     "en": "golden",
     "ja": "金色の",
-    "mode": "spell"
-  },
-  {
-    "en": "good",
-    "ja": "良い",
-    "mode": "spell"
-  },
-  {
-    "en": "goodbye",
-    "ja": "さようなら",
     "mode": "spell"
   },
   {
@@ -2227,11 +1592,6 @@
   {
     "en": "grace",
     "ja": "優雅さ",
-    "mode": "spell"
-  },
-  {
-    "en": "grade",
-    "ja": "学年",
     "mode": "spell"
   },
   {
@@ -2250,28 +1610,8 @@
     "mode": "spell"
   },
   {
-    "en": "grandfather",
-    "ja": "祖父",
-    "mode": "spell"
-  },
-  {
-    "en": "grandmother",
-    "ja": "祖母",
-    "mode": "spell"
-  },
-  {
     "en": "grandson",
     "ja": "孫息子",
-    "mode": "spell"
-  },
-  {
-    "en": "grape",
-    "ja": "ブドウ",
-    "mode": "spell"
-  },
-  {
-    "en": "grass",
-    "ja": "草",
     "mode": "spell"
   },
   {
@@ -2280,58 +1620,13 @@
     "mode": "choice"
   },
   {
-    "en": "gray",
-    "ja": "灰色の",
-    "mode": "spell"
-  },
-  {
-    "en": "great",
-    "ja": "すばらしい",
-    "mode": "spell"
-  },
-  {
-    "en": "green",
-    "ja": "緑の",
-    "mode": "spell"
-  },
-  {
-    "en": "greet",
-    "ja": "あいさつする",
-    "mode": "spell"
-  },
-  {
     "en": "grocery",
     "ja": "食料品店",
     "mode": "spell"
   },
   {
-    "en": "ground",
-    "ja": "地面",
-    "mode": "spell"
-  },
-  {
-    "en": "group",
-    "ja": "グループ",
-    "mode": "spell"
-  },
-  {
-    "en": "grow",
-    "ja": "育つ",
-    "mode": "spell"
-  },
-  {
     "en": "guard",
     "ja": "守る",
-    "mode": "spell"
-  },
-  {
-    "en": "guess",
-    "ja": "推測する",
-    "mode": "spell"
-  },
-  {
-    "en": "guest",
-    "ja": "客",
     "mode": "spell"
   },
   {
@@ -2345,18 +1640,8 @@
     "mode": "spell"
   },
   {
-    "en": "guitar",
-    "ja": "ギター",
-    "mode": "spell"
-  },
-  {
     "en": "gun",
     "ja": "銃",
-    "mode": "spell"
-  },
-  {
-    "en": "guy",
-    "ja": "男",
     "mode": "spell"
   },
   {
@@ -2365,33 +1650,8 @@
     "mode": "spell"
   },
   {
-    "en": "habit",
-    "ja": "習慣",
-    "mode": "spell"
-  },
-  {
-    "en": "hair",
-    "ja": "髪",
-    "mode": "spell"
-  },
-  {
-    "en": "half",
-    "ja": "半分",
-    "mode": "spell"
-  },
-  {
-    "en": "hall",
-    "ja": "ホール",
-    "mode": "spell"
-  },
-  {
     "en": "hammer",
     "ja": "ハンマー",
-    "mode": "spell"
-  },
-  {
-    "en": "hand",
-    "ja": "手",
     "mode": "spell"
   },
   {
@@ -2400,64 +1660,14 @@
     "mode": "spell"
   },
   {
-    "en": "happen",
-    "ja": "起こる",
-    "mode": "spell"
-  },
-  {
-    "en": "happy",
-    "ja": "幸せな",
-    "mode": "spell"
-  },
-  {
     "en": "harbor",
     "ja": "港",
-    "mode": "spell"
-  },
-  {
-    "en": "hard",
-    "ja": "難しい",
     "mode": "spell"
   },
   {
     "en": "harvest",
     "ja": "収穫",
     "mode": "choice"
-  },
-  {
-    "en": "hat",
-    "ja": "帽子",
-    "mode": "spell"
-  },
-  {
-    "en": "have",
-    "ja": "持つ",
-    "mode": "spell"
-  },
-  {
-    "en": "he",
-    "ja": "彼",
-    "mode": "spell"
-  },
-  {
-    "en": "head",
-    "ja": "頭",
-    "mode": "spell"
-  },
-  {
-    "en": "health",
-    "ja": "健康",
-    "mode": "spell"
-  },
-  {
-    "en": "hear",
-    "ja": "聞く",
-    "mode": "spell"
-  },
-  {
-    "en": "heart",
-    "ja": "心",
-    "mode": "spell"
   },
   {
     "en": "heat",
@@ -2467,11 +1677,6 @@
   {
     "en": "heaven",
     "ja": "天国",
-    "mode": "spell"
-  },
-  {
-    "en": "heavy",
-    "ja": "重い",
     "mode": "spell"
   },
   {
@@ -2485,26 +1690,6 @@
     "mode": "spell"
   },
   {
-    "en": "hello",
-    "ja": "こんにちは",
-    "mode": "spell"
-  },
-  {
-    "en": "help",
-    "ja": "助ける",
-    "mode": "spell"
-  },
-  {
-    "en": "her",
-    "ja": "彼女の",
-    "mode": "spell"
-  },
-  {
-    "en": "here",
-    "ja": "ここに",
-    "mode": "spell"
-  },
-  {
     "en": "hero",
     "ja": "英雄",
     "mode": "spell"
@@ -2515,28 +1700,8 @@
     "mode": "spell"
   },
   {
-    "en": "hide",
-    "ja": "隠す",
-    "mode": "spell"
-  },
-  {
-    "en": "high",
-    "ja": "高い",
-    "mode": "spell"
-  },
-  {
     "en": "hike",
     "ja": "ハイキングする",
-    "mode": "spell"
-  },
-  {
-    "en": "hill",
-    "ja": "丘",
-    "mode": "spell"
-  },
-  {
-    "en": "him",
-    "ja": "彼を",
     "mode": "spell"
   },
   {
@@ -2550,88 +1715,13 @@
     "mode": "spell"
   },
   {
-    "en": "his",
-    "ja": "彼の",
-    "mode": "spell"
-  },
-  {
-    "en": "history",
-    "ja": "歴史",
-    "mode": "spell"
-  },
-  {
     "en": "hit",
     "ja": "打つ",
     "mode": "spell"
   },
   {
-    "en": "hobby",
-    "ja": "趣味",
-    "mode": "spell"
-  },
-  {
-    "en": "hold",
-    "ja": "持つ",
-    "mode": "spell"
-  },
-  {
-    "en": "hole",
-    "ja": "穴",
-    "mode": "spell"
-  },
-  {
-    "en": "holiday",
-    "ja": "休日",
-    "mode": "spell"
-  },
-  {
-    "en": "home",
-    "ja": "家",
-    "mode": "spell"
-  },
-  {
     "en": "honest",
     "ja": "正直な",
-    "mode": "spell"
-  },
-  {
-    "en": "hope",
-    "ja": "希望する",
-    "mode": "spell"
-  },
-  {
-    "en": "horse",
-    "ja": "馬",
-    "mode": "spell"
-  },
-  {
-    "en": "hospital",
-    "ja": "病院",
-    "mode": "spell"
-  },
-  {
-    "en": "hot",
-    "ja": "暑い",
-    "mode": "spell"
-  },
-  {
-    "en": "hotel",
-    "ja": "ホテル",
-    "mode": "spell"
-  },
-  {
-    "en": "hour",
-    "ja": "時間",
-    "mode": "spell"
-  },
-  {
-    "en": "house",
-    "ja": "家",
-    "mode": "spell"
-  },
-  {
-    "en": "how",
-    "ja": "どのように",
     "mode": "spell"
   },
   {
@@ -2660,36 +1750,6 @@
     "mode": "spell"
   },
   {
-    "en": "hungry",
-    "ja": "空腹の",
-    "mode": "spell"
-  },
-  {
-    "en": "hurry",
-    "ja": "急ぐ",
-    "mode": "spell"
-  },
-  {
-    "en": "hurt",
-    "ja": "傷つける",
-    "mode": "spell"
-  },
-  {
-    "en": "husband",
-    "ja": "夫",
-    "mode": "spell"
-  },
-  {
-    "en": "ice",
-    "ja": "氷",
-    "mode": "spell"
-  },
-  {
-    "en": "idea",
-    "ja": "考え",
-    "mode": "spell"
-  },
-  {
     "en": "identical",
     "ja": "同一の",
     "mode": "spell"
@@ -2697,11 +1757,6 @@
   {
     "en": "identify",
     "ja": "特定する",
-    "mode": "spell"
-  },
-  {
-    "en": "if",
-    "ja": "もし",
     "mode": "spell"
   },
   {
@@ -2725,11 +1780,6 @@
     "mode": "spell"
   },
   {
-    "en": "imagine",
-    "ja": "想像する",
-    "mode": "spell"
-  },
-  {
     "en": "immediate",
     "ja": "すぐに",
     "mode": "spell"
@@ -2745,11 +1795,6 @@
     "mode": "spell"
   },
   {
-    "en": "important",
-    "ja": "重要な",
-    "mode": "spell"
-  },
-  {
     "en": "impossible",
     "ja": "不可能な",
     "mode": "spell"
@@ -2762,11 +1807,6 @@
   {
     "en": "improve",
     "ja": "改善する",
-    "mode": "spell"
-  },
-  {
-    "en": "in",
-    "ja": "～の中に",
     "mode": "spell"
   },
   {
@@ -2845,11 +1885,6 @@
     "mode": "spell"
   },
   {
-    "en": "information",
-    "ja": "情報",
-    "mode": "spell"
-  },
-  {
     "en": "injure",
     "ja": "けがをさせる",
     "mode": "spell"
@@ -2857,11 +1892,6 @@
   {
     "en": "insect",
     "ja": "昆虫",
-    "mode": "spell"
-  },
-  {
-    "en": "inside",
-    "ja": "内部",
     "mode": "spell"
   },
   {
@@ -2915,21 +1945,6 @@
     "mode": "spell"
   },
   {
-    "en": "interview",
-    "ja": "面接",
-    "mode": "spell"
-  },
-  {
-    "en": "into",
-    "ja": "～の中へ",
-    "mode": "spell"
-  },
-  {
-    "en": "introduce",
-    "ja": "紹介する",
-    "mode": "spell"
-  },
-  {
     "en": "invent",
     "ja": "発明する",
     "mode": "spell"
@@ -2955,38 +1970,13 @@
     "mode": "spell"
   },
   {
-    "en": "island",
-    "ja": "島",
-    "mode": "spell"
-  },
-  {
     "en": "issue",
     "ja": "問題",
     "mode": "spell"
   },
   {
-    "en": "it",
-    "ja": "それ",
-    "mode": "spell"
-  },
-  {
-    "en": "item",
-    "ja": "品物",
-    "mode": "spell"
-  },
-  {
-    "en": "its",
-    "ja": "それの",
-    "mode": "spell"
-  },
-  {
     "en": "itself",
     "ja": "それ自体",
-    "mode": "spell"
-  },
-  {
-    "en": "jacket",
-    "ja": "ジャケット",
     "mode": "spell"
   },
   {
@@ -2997,21 +1987,6 @@
   {
     "en": "jam",
     "ja": "ジャム",
-    "mode": "spell"
-  },
-  {
-    "en": "January",
-    "ja": "1月",
-    "mode": "spell"
-  },
-  {
-    "en": "Japan",
-    "ja": "日本",
-    "mode": "spell"
-  },
-  {
-    "en": "Japanese",
-    "ja": "日本語の",
     "mode": "spell"
   },
   {
@@ -3045,11 +2020,6 @@
     "mode": "spell"
   },
   {
-    "en": "jeans",
-    "ja": "ジーンズ",
-    "mode": "spell"
-  },
-  {
     "en": "jeep",
     "ja": "ジープ",
     "mode": "spell"
@@ -3070,18 +2040,8 @@
     "mode": "spell"
   },
   {
-    "en": "jet",
-    "ja": "ジェット機",
-    "mode": "spell"
-  },
-  {
     "en": "jewel",
     "ja": "宝石",
-    "mode": "spell"
-  },
-  {
-    "en": "jewelry",
-    "ja": "宝石類",
     "mode": "spell"
   },
   {
@@ -3092,11 +2052,6 @@
   {
     "en": "jingle",
     "ja": "チャイム",
-    "mode": "spell"
-  },
-  {
-    "en": "job",
-    "ja": "仕事",
     "mode": "spell"
   },
   {
@@ -3117,16 +2072,6 @@
   {
     "en": "jogging",
     "ja": "ジョギング",
-    "mode": "spell"
-  },
-  {
-    "en": "join",
-    "ja": "加わる",
-    "mode": "spell"
-  },
-  {
-    "en": "joining",
-    "ja": "参加",
     "mode": "spell"
   },
   {
@@ -3205,11 +2150,6 @@
     "mode": "spell"
   },
   {
-    "en": "judge",
-    "ja": "判断する",
-    "mode": "spell"
-  },
-  {
     "en": "judgement",
     "ja": "判断",
     "mode": "spell"
@@ -3220,18 +2160,8 @@
     "mode": "spell"
   },
   {
-    "en": "juice",
-    "ja": "ジュース",
-    "mode": "spell"
-  },
-  {
     "en": "juicy",
     "ja": "ジューシーな",
-    "mode": "spell"
-  },
-  {
-    "en": "July",
-    "ja": "7月",
     "mode": "spell"
   },
   {
@@ -3242,16 +2172,6 @@
   {
     "en": "jumbo",
     "ja": "巨大な",
-    "mode": "spell"
-  },
-  {
-    "en": "jump",
-    "ja": "跳ぶ",
-    "mode": "spell"
-  },
-  {
-    "en": "June",
-    "ja": "6月",
     "mode": "spell"
   },
   {
@@ -3272,11 +2192,6 @@
   {
     "en": "jury",
     "ja": "陪審",
-    "mode": "spell"
-  },
-  {
-    "en": "just",
-    "ja": "ちょうど",
     "mode": "spell"
   },
   {
@@ -3340,18 +2255,8 @@
     "mode": "spell"
   },
   {
-    "en": "keep",
-    "ja": "保つ",
-    "mode": "spell"
-  },
-  {
     "en": "keeper",
     "ja": "管理人",
-    "mode": "spell"
-  },
-  {
-    "en": "keeping",
-    "ja": "保管",
     "mode": "spell"
   },
   {
@@ -3375,11 +2280,6 @@
     "mode": "spell"
   },
   {
-    "en": "key",
-    "ja": "鍵",
-    "mode": "spell"
-  },
-  {
     "en": "keyboard",
     "ja": "キーボード",
     "mode": "spell"
@@ -3395,18 +2295,8 @@
     "mode": "spell"
   },
   {
-    "en": "kick",
-    "ja": "蹴る",
-    "mode": "spell"
-  },
-  {
     "en": "kickoff",
     "ja": "キックオフ",
-    "mode": "spell"
-  },
-  {
-    "en": "kid",
-    "ja": "子供",
     "mode": "spell"
   },
   {
@@ -3422,11 +2312,6 @@
   {
     "en": "kidney",
     "ja": "腎臓",
-    "mode": "spell"
-  },
-  {
-    "en": "kill",
-    "ja": "殺す",
     "mode": "spell"
   },
   {
@@ -3450,11 +2335,6 @@
     "mode": "spell"
   },
   {
-    "en": "kind",
-    "ja": "親切な",
-    "mode": "spell"
-  },
-  {
     "en": "kindergarten",
     "ja": "幼稚園",
     "mode": "spell"
@@ -3470,11 +2350,6 @@
     "mode": "spell"
   },
   {
-    "en": "king",
-    "ja": "王",
-    "mode": "spell"
-  },
-  {
     "en": "kingdom",
     "ja": "王国",
     "mode": "spell"
@@ -3485,23 +2360,8 @@
     "mode": "spell"
   },
   {
-    "en": "kiss",
-    "ja": "キスする",
-    "mode": "spell"
-  },
-  {
     "en": "kit",
     "ja": "道具一式",
-    "mode": "spell"
-  },
-  {
-    "en": "kitchen",
-    "ja": "台所",
-    "mode": "spell"
-  },
-  {
-    "en": "kite",
-    "ja": "凧",
     "mode": "spell"
   },
   {
@@ -3520,18 +2380,8 @@
     "mode": "spell"
   },
   {
-    "en": "knee",
-    "ja": "膝",
-    "mode": "spell"
-  },
-  {
     "en": "kneel",
     "ja": "ひざまずく",
-    "mode": "spell"
-  },
-  {
-    "en": "knife",
-    "ja": "ナイフ",
     "mode": "spell"
   },
   {
@@ -3557,11 +2407,6 @@
   {
     "en": "knot",
     "ja": "結び目",
-    "mode": "spell"
-  },
-  {
-    "en": "know",
-    "ja": "知る",
     "mode": "spell"
   },
   {
@@ -3595,11 +2440,6 @@
     "mode": "spell"
   },
   {
-    "en": "lady",
-    "ja": "女性",
-    "mode": "spell"
-  },
-  {
     "en": "lake",
     "ja": "湖",
     "mode": "spell"
@@ -3620,18 +2460,8 @@
     "mode": "spell"
   },
   {
-    "en": "language",
-    "ja": "言語",
-    "mode": "spell"
-  },
-  {
     "en": "lantern",
     "ja": "ランタン",
-    "mode": "spell"
-  },
-  {
-    "en": "large",
-    "ja": "大きな",
     "mode": "spell"
   },
   {
@@ -3640,38 +2470,13 @@
     "mode": "spell"
   },
   {
-    "en": "late",
-    "ja": "遅い",
-    "mode": "spell"
-  },
-  {
-    "en": "laugh",
-    "ja": "笑う",
-    "mode": "spell"
-  },
-  {
     "en": "law",
     "ja": "法律",
     "mode": "spell"
   },
   {
-    "en": "lazy",
-    "ja": "怠け者の",
-    "mode": "spell"
-  },
-  {
     "en": "lead",
     "ja": "導く",
-    "mode": "spell"
-  },
-  {
-    "en": "leaf",
-    "ja": "葉",
-    "mode": "spell"
-  },
-  {
-    "en": "learn",
-    "ja": "学ぶ",
     "mode": "spell"
   },
   {
@@ -3685,23 +2490,8 @@
     "mode": "spell"
   },
   {
-    "en": "leave",
-    "ja": "去る",
-    "mode": "spell"
-  },
-  {
     "en": "lecture",
     "ja": "講義",
-    "mode": "spell"
-  },
-  {
-    "en": "left",
-    "ja": "左",
-    "mode": "spell"
-  },
-  {
-    "en": "leg",
-    "ja": "脚",
     "mode": "spell"
   },
   {
@@ -3725,73 +2515,8 @@
     "mode": "spell"
   },
   {
-    "en": "lesson",
-    "ja": "授業",
-    "mode": "spell"
-  },
-  {
-    "en": "let",
-    "ja": "～させる",
-    "mode": "spell"
-  },
-  {
-    "en": "letter",
-    "ja": "手紙",
-    "mode": "spell"
-  },
-  {
     "en": "level",
     "ja": "レベル",
-    "mode": "spell"
-  },
-  {
-    "en": "library",
-    "ja": "図書館",
-    "mode": "spell"
-  },
-  {
-    "en": "life",
-    "ja": "生活",
-    "mode": "spell"
-  },
-  {
-    "en": "light",
-    "ja": "光",
-    "mode": "spell"
-  },
-  {
-    "en": "like",
-    "ja": "好き",
-    "mode": "spell"
-  },
-  {
-    "en": "line",
-    "ja": "線",
-    "mode": "spell"
-  },
-  {
-    "en": "lion",
-    "ja": "ライオン",
-    "mode": "spell"
-  },
-  {
-    "en": "list",
-    "ja": "一覧",
-    "mode": "spell"
-  },
-  {
-    "en": "listen",
-    "ja": "聞く",
-    "mode": "spell"
-  },
-  {
-    "en": "little",
-    "ja": "小さい",
-    "mode": "spell"
-  },
-  {
-    "en": "live",
-    "ja": "住む",
     "mode": "spell"
   },
   {
@@ -3820,21 +2545,6 @@
     "mode": "spell"
   },
   {
-    "en": "lonely",
-    "ja": "寂しい",
-    "mode": "spell"
-  },
-  {
-    "en": "long",
-    "ja": "長い",
-    "mode": "spell"
-  },
-  {
-    "en": "look",
-    "ja": "見る",
-    "mode": "spell"
-  },
-  {
     "en": "loose",
     "ja": "ゆるい",
     "mode": "spell"
@@ -3845,18 +2555,8 @@
     "mode": "spell"
   },
   {
-    "en": "lot",
-    "ja": "たくさん",
-    "mode": "spell"
-  },
-  {
     "en": "loud",
     "ja": "大きな声の",
-    "mode": "spell"
-  },
-  {
-    "en": "love",
-    "ja": "愛する",
     "mode": "spell"
   },
   {
@@ -3870,18 +2570,8 @@
     "mode": "choice"
   },
   {
-    "en": "luck",
-    "ja": "運",
-    "mode": "spell"
-  },
-  {
     "en": "luckily",
     "ja": "幸運にも",
-    "mode": "spell"
-  },
-  {
-    "en": "lunch",
-    "ja": "昼食",
     "mode": "spell"
   },
   {
@@ -3890,28 +2580,13 @@
     "mode": "spell"
   },
   {
-    "en": "machine",
-    "ja": "機械",
-    "mode": "spell"
-  },
-  {
     "en": "mad",
     "ja": "怒った",
     "mode": "spell"
   },
   {
-    "en": "magazine",
-    "ja": "雑誌",
-    "mode": "spell"
-  },
-  {
     "en": "magic",
     "ja": "魔法",
-    "mode": "spell"
-  },
-  {
-    "en": "mail",
-    "ja": "郵便",
     "mode": "spell"
   },
   {
@@ -3925,18 +2600,8 @@
     "mode": "spell"
   },
   {
-    "en": "make",
-    "ja": "作る",
-    "mode": "spell"
-  },
-  {
     "en": "mammal",
     "ja": "哺乳類",
-    "mode": "spell"
-  },
-  {
-    "en": "man",
-    "ja": "男",
     "mode": "spell"
   },
   {
@@ -3957,16 +2622,6 @@
   {
     "en": "manufacture",
     "ja": "製造する",
-    "mode": "spell"
-  },
-  {
-    "en": "many",
-    "ja": "多くの",
-    "mode": "spell"
-  },
-  {
-    "en": "map",
-    "ja": "地図",
     "mode": "spell"
   },
   {
@@ -3995,48 +2650,13 @@
     "mode": "spell"
   },
   {
-    "en": "May",
-    "ja": "5月",
-    "mode": "spell"
-  },
-  {
-    "en": "maybe",
-    "ja": "たぶん",
-    "mode": "spell"
-  },
-  {
     "en": "meadow",
     "ja": "牧草地",
     "mode": "choice"
   },
   {
-    "en": "mean",
-    "ja": "意味する",
-    "mode": "spell"
-  },
-  {
-    "en": "meat",
-    "ja": "肉",
-    "mode": "spell"
-  },
-  {
-    "en": "meet",
-    "ja": "会う",
-    "mode": "spell"
-  },
-  {
     "en": "member",
     "ja": "会員",
-    "mode": "spell"
-  },
-  {
-    "en": "memory",
-    "ja": "記憶",
-    "mode": "spell"
-  },
-  {
-    "en": "men",
-    "ja": "男たち",
     "mode": "spell"
   },
   {
@@ -4045,53 +2665,13 @@
     "mode": "spell"
   },
   {
-    "en": "merry",
-    "ja": "陽気な",
-    "mode": "spell"
-  },
-  {
-    "en": "message",
-    "ja": "メッセージ",
-    "mode": "spell"
-  },
-  {
-    "en": "middle",
-    "ja": "真ん中",
-    "mode": "spell"
-  },
-  {
     "en": "might",
     "ja": "～かもしれない",
     "mode": "spell"
   },
   {
-    "en": "milk",
-    "ja": "牛乳",
-    "mode": "spell"
-  },
-  {
-    "en": "mind",
-    "ja": "心",
-    "mode": "spell"
-  },
-  {
-    "en": "mine",
-    "ja": "私のもの",
-    "mode": "spell"
-  },
-  {
-    "en": "minute",
-    "ja": "分",
-    "mode": "spell"
-  },
-  {
     "en": "mirror",
     "ja": "鏡",
-    "mode": "spell"
-  },
-  {
-    "en": "miss",
-    "ja": "恋しく思う",
     "mode": "spell"
   },
   {
@@ -4110,86 +2690,6 @@
     "mode": "spell"
   },
   {
-    "en": "Monday",
-    "ja": "月曜日",
-    "mode": "spell"
-  },
-  {
-    "en": "money",
-    "ja": "お金",
-    "mode": "spell"
-  },
-  {
-    "en": "month",
-    "ja": "月",
-    "mode": "spell"
-  },
-  {
-    "en": "moon",
-    "ja": "月",
-    "mode": "spell"
-  },
-  {
-    "en": "morning",
-    "ja": "朝",
-    "mode": "spell"
-  },
-  {
-    "en": "most",
-    "ja": "最も",
-    "mode": "spell"
-  },
-  {
-    "en": "mother",
-    "ja": "母",
-    "mode": "spell"
-  },
-  {
-    "en": "mountain",
-    "ja": "山",
-    "mode": "spell"
-  },
-  {
-    "en": "mouse",
-    "ja": "ネズミ",
-    "mode": "spell"
-  },
-  {
-    "en": "mouth",
-    "ja": "口",
-    "mode": "spell"
-  },
-  {
-    "en": "move",
-    "ja": "動く",
-    "mode": "spell"
-  },
-  {
-    "en": "movie",
-    "ja": "映画",
-    "mode": "spell"
-  },
-  {
-    "en": "much",
-    "ja": "多くの",
-    "mode": "spell"
-  },
-  {
-    "en": "music",
-    "ja": "音楽",
-    "mode": "spell"
-  },
-  {
-    "en": "must",
-    "ja": "～しなければならない",
-    "mode": "spell"
-  },
-  {
-    "en": "my",
-    "ja": "私の",
-    "mode": "spell"
-  },
-  {
     "en": "myself",
     "ja": "私自身",
     "mode": "spell"
@@ -4197,11 +2697,6 @@
   {
     "en": "nail",
     "ja": "爪",
-    "mode": "spell"
-  },
-  {
-    "en": "name",
-    "ja": "名前",
     "mode": "spell"
   },
   {
@@ -4260,11 +2755,6 @@
     "mode": "spell"
   },
   {
-    "en": "near",
-    "ja": "近い",
-    "mode": "spell"
-  },
-  {
     "en": "nearby",
     "ja": "近くに",
     "mode": "spell"
@@ -4290,28 +2780,13 @@
     "mode": "spell"
   },
   {
-    "en": "neck",
-    "ja": "首",
-    "mode": "spell"
-  },
-  {
     "en": "necklace",
     "ja": "ネックレス",
     "mode": "spell"
   },
   {
-    "en": "need",
-    "ja": "必要とする",
-    "mode": "spell"
-  },
-  {
     "en": "needle",
     "ja": "針",
-    "mode": "spell"
-  },
-  {
-    "en": "neighbor",
-    "ja": "隣人",
     "mode": "spell"
   },
   {
@@ -4340,26 +2815,6 @@
     "mode": "spell"
   },
   {
-    "en": "never",
-    "ja": "決して～ない",
-    "mode": "spell"
-  },
-  {
-    "en": "new",
-    "ja": "新しい",
-    "mode": "spell"
-  },
-  {
-    "en": "news",
-    "ja": "ニュース",
-    "mode": "spell"
-  },
-  {
-    "en": "newspaper",
-    "ja": "新聞",
-    "mode": "spell"
-  },
-  {
     "en": "next",
     "ja": "次の",
     "mode": "spell"
@@ -4370,43 +2825,8 @@
     "mode": "spell"
   },
   {
-    "en": "nice",
-    "ja": "素敵な",
-    "mode": "spell"
-  },
-  {
     "en": "niece",
     "ja": "姪",
-    "mode": "spell"
-  },
-  {
-    "en": "night",
-    "ja": "夜",
-    "mode": "spell"
-  },
-  {
-    "en": "nine",
-    "ja": "9",
-    "mode": "spell"
-  },
-  {
-    "en": "nineteen",
-    "ja": "19",
-    "mode": "spell"
-  },
-  {
-    "en": "ninety",
-    "ja": "90",
-    "mode": "spell"
-  },
-  {
-    "en": "ninth",
-    "ja": "9番目の",
-    "mode": "spell"
-  },
-  {
-    "en": "no",
-    "ja": "いいえ",
     "mode": "spell"
   },
   {
@@ -4417,11 +2837,6 @@
   {
     "en": "nobody",
     "ja": "誰も～ない",
-    "mode": "spell"
-  },
-  {
-    "en": "noise",
-    "ja": "騒音",
     "mode": "spell"
   },
   {
@@ -4455,21 +2870,6 @@
     "mode": "spell"
   },
   {
-    "en": "nose",
-    "ja": "鼻",
-    "mode": "spell"
-  },
-  {
-    "en": "note",
-    "ja": "メモ",
-    "mode": "spell"
-  },
-  {
-    "en": "nothing",
-    "ja": "何もない",
-    "mode": "spell"
-  },
-  {
     "en": "notice",
     "ja": "気づく",
     "mode": "spell"
@@ -4480,28 +2880,8 @@
     "mode": "spell"
   },
   {
-    "en": "November",
-    "ja": "11月",
-    "mode": "spell"
-  },
-  {
-    "en": "now",
-    "ja": "今",
-    "mode": "spell"
-  },
-  {
     "en": "nuclear",
     "ja": "核の",
-    "mode": "spell"
-  },
-  {
-    "en": "number",
-    "ja": "数",
-    "mode": "spell"
-  },
-  {
-    "en": "nurse",
-    "ja": "看護師",
     "mode": "spell"
   },
   {
@@ -4560,11 +2940,6 @@
     "mode": "spell"
   },
   {
-    "en": "October",
-    "ja": "10月",
-    "mode": "spell"
-  },
-  {
     "en": "odd",
     "ja": "奇妙な",
     "mode": "spell"
@@ -4575,23 +2950,8 @@
     "mode": "spell"
   },
   {
-    "en": "office",
-    "ja": "事務所",
-    "mode": "spell"
-  },
-  {
-    "en": "officer",
-    "ja": "役人",
-    "mode": "spell"
-  },
-  {
     "en": "official",
     "ja": "公式の",
-    "mode": "spell"
-  },
-  {
-    "en": "often",
-    "ja": "しばしば",
     "mode": "spell"
   },
   {
@@ -4600,43 +2960,8 @@
     "mode": "spell"
   },
   {
-    "en": "old",
-    "ja": "古い",
-    "mode": "spell"
-  },
-  {
-    "en": "on",
-    "ja": "～の上に",
-    "mode": "spell"
-  },
-  {
-    "en": "once",
-    "ja": "かつて",
-    "mode": "spell"
-  },
-  {
-    "en": "one",
-    "ja": "一つ",
-    "mode": "spell"
-  },
-  {
     "en": "onion",
     "ja": "玉ねぎ",
-    "mode": "spell"
-  },
-  {
-    "en": "only",
-    "ja": "ただ～だけ",
-    "mode": "spell"
-  },
-  {
-    "en": "open",
-    "ja": "開く",
-    "mode": "spell"
-  },
-  {
-    "en": "opera",
-    "ja": "オペラ",
     "mode": "spell"
   },
   {
@@ -4670,11 +2995,6 @@
     "mode": "spell"
   },
   {
-    "en": "orange",
-    "ja": "オレンジ",
-    "mode": "spell"
-  },
-  {
     "en": "orbit",
     "ja": "軌道",
     "mode": "spell"
@@ -4682,11 +3002,6 @@
   {
     "en": "orchestra",
     "ja": "オーケストラ",
-    "mode": "spell"
-  },
-  {
-    "en": "order",
-    "ja": "注文する",
     "mode": "spell"
   },
   {
@@ -4715,11 +3030,6 @@
     "mode": "spell"
   },
   {
-    "en": "other",
-    "ja": "他の",
-    "mode": "spell"
-  },
-  {
     "en": "otherwise",
     "ja": "さもなければ",
     "mode": "spell"
@@ -4727,16 +3037,6 @@
   {
     "en": "ought",
     "ja": "～すべきである",
-    "mode": "spell"
-  },
-  {
-    "en": "our",
-    "ja": "私たちの",
-    "mode": "spell"
-  },
-  {
-    "en": "out",
-    "ja": "外へ",
     "mode": "spell"
   },
   {
@@ -4765,11 +3065,6 @@
     "mode": "spell"
   },
   {
-    "en": "outside",
-    "ja": "外側",
-    "mode": "spell"
-  },
-  {
     "en": "outstanding",
     "ja": "優れた",
     "mode": "spell"
@@ -4777,11 +3072,6 @@
   {
     "en": "oven",
     "ja": "オーブン",
-    "mode": "spell"
-  },
-  {
-    "en": "over",
-    "ja": "～の上に",
     "mode": "spell"
   },
   {
@@ -4800,16 +3090,6 @@
     "mode": "spell"
   },
   {
-    "en": "own",
-    "ja": "自分の",
-    "mode": "spell"
-  },
-  {
-    "en": "owner",
-    "ja": "所有者",
-    "mode": "spell"
-  },
-  {
     "en": "oxygen",
     "ja": "酸素",
     "mode": "spell"
@@ -4820,28 +3100,8 @@
     "mode": "spell"
   },
   {
-    "en": "page",
-    "ja": "ページ",
-    "mode": "spell"
-  },
-  {
     "en": "pain",
     "ja": "痛み",
-    "mode": "spell"
-  },
-  {
-    "en": "paint",
-    "ja": "塗る",
-    "mode": "spell"
-  },
-  {
-    "en": "pair",
-    "ja": "一対",
-    "mode": "spell"
-  },
-  {
-    "en": "palace",
-    "ja": "宮殿",
     "mode": "spell"
   },
   {
@@ -4860,21 +3120,6 @@
     "mode": "spell"
   },
   {
-    "en": "paper",
-    "ja": "紙",
-    "mode": "spell"
-  },
-  {
-    "en": "parent",
-    "ja": "親",
-    "mode": "spell"
-  },
-  {
-    "en": "park",
-    "ja": "公園",
-    "mode": "spell"
-  },
-  {
     "en": "part",
     "ja": "部分",
     "mode": "spell"
@@ -4885,16 +3130,6 @@
     "mode": "spell"
   },
   {
-    "en": "partner",
-    "ja": "仲間",
-    "mode": "spell"
-  },
-  {
-    "en": "party",
-    "ja": "パーティー",
-    "mode": "spell"
-  },
-  {
     "en": "pass",
     "ja": "通る",
     "mode": "spell"
@@ -4902,11 +3137,6 @@
   {
     "en": "passage",
     "ja": "通路",
-    "mode": "spell"
-  },
-  {
-    "en": "past",
-    "ja": "過去",
     "mode": "spell"
   },
   {
@@ -4935,16 +3165,6 @@
     "mode": "spell"
   },
   {
-    "en": "pay",
-    "ja": "支払う",
-    "mode": "spell"
-  },
-  {
-    "en": "peace",
-    "ja": "平和",
-    "mode": "spell"
-  },
-  {
     "en": "peach",
     "ja": "桃",
     "mode": "spell"
@@ -4957,21 +3177,6 @@
   {
     "en": "peculiar",
     "ja": "奇妙な",
-    "mode": "spell"
-  },
-  {
-    "en": "pen",
-    "ja": "ペン",
-    "mode": "spell"
-  },
-  {
-    "en": "pencil",
-    "ja": "鉛筆",
-    "mode": "spell"
-  },
-  {
-    "en": "people",
-    "ja": "人々",
     "mode": "spell"
   },
   {
@@ -4990,11 +3195,6 @@
     "mode": "spell"
   },
   {
-    "en": "period",
-    "ja": "期間",
-    "mode": "spell"
-  },
-  {
     "en": "permanent",
     "ja": "永久の",
     "mode": "spell"
@@ -5002,31 +3202,6 @@
   {
     "en": "permit",
     "ja": "許可する",
-    "mode": "spell"
-  },
-  {
-    "en": "person",
-    "ja": "人",
-    "mode": "spell"
-  },
-  {
-    "en": "personal",
-    "ja": "個人的な",
-    "mode": "spell"
-  },
-  {
-    "en": "pet",
-    "ja": "ペット",
-    "mode": "spell"
-  },
-  {
-    "en": "phone",
-    "ja": "電話",
-    "mode": "spell"
-  },
-  {
-    "en": "photo",
-    "ja": "写真",
     "mode": "spell"
   },
   {
@@ -5040,31 +3215,6 @@
     "mode": "spell"
   },
   {
-    "en": "piano",
-    "ja": "ピアノ",
-    "mode": "spell"
-  },
-  {
-    "en": "pick",
-    "ja": "選ぶ",
-    "mode": "spell"
-  },
-  {
-    "en": "picture",
-    "ja": "写真",
-    "mode": "spell"
-  },
-  {
-    "en": "piece",
-    "ja": "一片",
-    "mode": "spell"
-  },
-  {
-    "en": "pig",
-    "ja": "豚",
-    "mode": "spell"
-  },
-  {
     "en": "pilot",
     "ja": "パイロット",
     "mode": "spell"
@@ -5075,28 +3225,13 @@
     "mode": "spell"
   },
   {
-    "en": "pink",
-    "ja": "ピンク色の",
-    "mode": "spell"
-  },
-  {
     "en": "pipe",
     "ja": "管",
     "mode": "spell"
   },
   {
-    "en": "place",
-    "ja": "場所",
-    "mode": "spell"
-  },
-  {
     "en": "plain",
     "ja": "平らな",
-    "mode": "spell"
-  },
-  {
-    "en": "plan",
-    "ja": "計画",
     "mode": "spell"
   },
   {
@@ -5180,16 +3315,6 @@
     "mode": "spell"
   },
   {
-    "en": "quarter",
-    "ja": "4分の1",
-    "mode": "spell"
-  },
-  {
-    "en": "quarterly",
-    "ja": "四半期の",
-    "mode": "spell"
-  },
-  {
     "en": "queen",
     "ja": "女王",
     "mode": "spell"
@@ -5210,11 +3335,6 @@
     "mode": "spell"
   },
   {
-    "en": "question",
-    "ja": "質問",
-    "mode": "spell"
-  },
-  {
     "en": "questionnaire",
     "ja": "アンケート",
     "mode": "spell"
@@ -5230,19 +3350,9 @@
     "mode": "spell"
   },
   {
-    "en": "quickly",
-    "ja": "速く",
-    "mode": "spell"
-  },
-  {
     "en": "quickness",
     "ja": "速さ",
     "mode": "spell"
-  },
-  {
-    "en": "quiet",
-    "ja": "静かな",
-    "mode": "choice"
   },
   {
     "en": "quietly",
@@ -5305,18 +3415,8 @@
     "mode": "spell"
   },
   {
-    "en": "radio",
-    "ja": "ラジオ",
-    "mode": "spell"
-  },
-  {
     "en": "rail",
     "ja": "鉄道",
-    "mode": "spell"
-  },
-  {
-    "en": "rain",
-    "ja": "雨",
     "mode": "spell"
   },
   {
@@ -5365,28 +3465,8 @@
     "mode": "spell"
   },
   {
-    "en": "read",
-    "ja": "読む",
-    "mode": "spell"
-  },
-  {
-    "en": "ready",
-    "ja": "用意ができた",
-    "mode": "spell"
-  },
-  {
-    "en": "real",
-    "ja": "本物の",
-    "mode": "spell"
-  },
-  {
     "en": "realize",
     "ja": "気づく",
-    "mode": "spell"
-  },
-  {
-    "en": "reason",
-    "ja": "理由",
     "mode": "spell"
   },
   {
@@ -5407,11 +3487,6 @@
   {
     "en": "record",
     "ja": "記録",
-    "mode": "spell"
-  },
-  {
-    "en": "red",
-    "ja": "赤い",
     "mode": "spell"
   },
   {
@@ -5480,11 +3555,6 @@
     "mode": "spell"
   },
   {
-    "en": "remember",
-    "ja": "覚えている",
-    "mode": "spell"
-  },
-  {
     "en": "remind",
     "ja": "思い出させる",
     "mode": "spell"
@@ -5507,11 +3577,6 @@
   {
     "en": "repair",
     "ja": "修理する",
-    "mode": "spell"
-  },
-  {
-    "en": "repeat",
-    "ja": "繰り返す",
     "mode": "spell"
   },
   {
@@ -5575,16 +3640,6 @@
     "mode": "spell"
   },
   {
-    "en": "restaurant",
-    "ja": "レストラン",
-    "mode": "spell"
-  },
-  {
-    "en": "result",
-    "ja": "結果",
-    "mode": "spell"
-  },
-  {
     "en": "return",
     "ja": "戻る",
     "mode": "spell"
@@ -5595,18 +3650,8 @@
     "mode": "spell"
   },
   {
-    "en": "review",
-    "ja": "復習する",
-    "mode": "spell"
-  },
-  {
     "en": "reward",
     "ja": "報酬",
-    "mode": "spell"
-  },
-  {
-    "en": "sad",
-    "ja": "悲しい",
     "mode": "spell"
   },
   {
@@ -5620,38 +3665,13 @@
     "mode": "spell"
   },
   {
-    "en": "salad",
-    "ja": "サラダ",
-    "mode": "spell"
-  },
-  {
-    "en": "sale",
-    "ja": "販売",
-    "mode": "spell"
-  },
-  {
     "en": "salt",
     "ja": "塩",
     "mode": "spell"
   },
   {
-    "en": "same",
-    "ja": "同じ",
-    "mode": "spell"
-  },
-  {
     "en": "sand",
     "ja": "砂",
-    "mode": "spell"
-  },
-  {
-    "en": "save",
-    "ja": "救う",
-    "mode": "spell"
-  },
-  {
-    "en": "say",
-    "ja": "言う",
     "mode": "spell"
   },
   {
@@ -5675,23 +3695,8 @@
     "mode": "spell"
   },
   {
-    "en": "school",
-    "ja": "学校",
-    "mode": "spell"
-  },
-  {
-    "en": "science",
-    "ja": "科学",
-    "mode": "spell"
-  },
-  {
     "en": "score",
     "ja": "得点",
-    "mode": "spell"
-  },
-  {
-    "en": "sea",
-    "ja": "海",
     "mode": "spell"
   },
   {
@@ -5705,33 +3710,13 @@
     "mode": "spell"
   },
   {
-    "en": "seat",
-    "ja": "席",
-    "mode": "spell"
-  },
-  {
-    "en": "second",
-    "ja": "2番目の",
-    "mode": "spell"
-  },
-  {
     "en": "secret",
     "ja": "秘密",
     "mode": "spell"
   },
   {
-    "en": "section",
-    "ja": "部分",
-    "mode": "spell"
-  },
-  {
     "en": "secure",
     "ja": "安全な",
-    "mode": "spell"
-  },
-  {
-    "en": "see",
-    "ja": "見る",
     "mode": "spell"
   },
   {
@@ -5755,11 +3740,6 @@
     "mode": "spell"
   },
   {
-    "en": "sell",
-    "ja": "売る",
-    "mode": "spell"
-  },
-  {
     "en": "send",
     "ja": "送る",
     "mode": "spell"
@@ -5767,11 +3747,6 @@
   {
     "en": "sense",
     "ja": "感覚",
-    "mode": "spell"
-  },
-  {
-    "en": "sentence",
-    "ja": "文",
     "mode": "spell"
   },
   {
@@ -5805,18 +3780,8 @@
     "mode": "spell"
   },
   {
-    "en": "set",
-    "ja": "置く",
-    "mode": "spell"
-  },
-  {
     "en": "settle",
     "ja": "解決する",
-    "mode": "spell"
-  },
-  {
-    "en": "seven",
-    "ja": "七",
     "mode": "spell"
   },
   {
@@ -5835,11 +3800,6 @@
     "mode": "spell"
   },
   {
-    "en": "shake",
-    "ja": "振る",
-    "mode": "spell"
-  },
-  {
     "en": "shall",
     "ja": "～だろう",
     "mode": "spell"
@@ -5855,33 +3815,13 @@
     "mode": "spell"
   },
   {
-    "en": "share",
-    "ja": "分け合う",
-    "mode": "spell"
-  },
-  {
     "en": "sharp",
     "ja": "鋭い",
     "mode": "spell"
   },
   {
-    "en": "she",
-    "ja": "彼女は",
-    "mode": "spell"
-  },
-  {
-    "en": "sheep",
-    "ja": "羊",
-    "mode": "spell"
-  },
-  {
     "en": "sheet",
     "ja": "シーツ",
-    "mode": "spell"
-  },
-  {
-    "en": "shelf",
-    "ja": "棚",
     "mode": "spell"
   },
   {
@@ -5900,16 +3840,6 @@
     "mode": "spell"
   },
   {
-    "en": "ship",
-    "ja": "船",
-    "mode": "spell"
-  },
-  {
-    "en": "shirt",
-    "ja": "シャツ",
-    "mode": "spell"
-  },
-  {
     "en": "sincere",
     "ja": "誠実な",
     "mode": "spell"
@@ -5925,28 +3855,8 @@
     "mode": "choice"
   },
   {
-    "en": "table",
-    "ja": "机",
-    "mode": "spell"
-  },
-  {
     "en": "tail",
     "ja": "しっぽ",
-    "mode": "spell"
-  },
-  {
-    "en": "take",
-    "ja": "取る",
-    "mode": "spell"
-  },
-  {
-    "en": "talk",
-    "ja": "話す",
-    "mode": "spell"
-  },
-  {
-    "en": "tall",
-    "ja": "背が高い",
     "mode": "spell"
   },
   {
@@ -5980,26 +3890,6 @@
     "mode": "spell"
   },
   {
-    "en": "tea",
-    "ja": "お茶",
-    "mode": "spell"
-  },
-  {
-    "en": "teach",
-    "ja": "教える",
-    "mode": "spell"
-  },
-  {
-    "en": "teacher",
-    "ja": "先生",
-    "mode": "spell"
-  },
-  {
-    "en": "team",
-    "ja": "チーム",
-    "mode": "spell"
-  },
-  {
     "en": "tear",
     "ja": "涙",
     "mode": "spell"
@@ -6010,28 +3900,8 @@
     "mode": "spell"
   },
   {
-    "en": "technology",
-    "ja": "技術",
-    "mode": "spell"
-  },
-  {
-    "en": "tell",
-    "ja": "伝える",
-    "mode": "spell"
-  },
-  {
     "en": "temperature",
     "ja": "温度",
-    "mode": "spell"
-  },
-  {
-    "en": "temple",
-    "ja": "寺院",
-    "mode": "spell"
-  },
-  {
-    "en": "ten",
-    "ja": "十",
     "mode": "spell"
   },
   {
@@ -6045,11 +3915,6 @@
     "mode": "spell"
   },
   {
-    "en": "tennis",
-    "ja": "テニス",
-    "mode": "spell"
-  },
-  {
     "en": "tent",
     "ja": "テント",
     "mode": "spell"
@@ -6060,53 +3925,8 @@
     "mode": "spell"
   },
   {
-    "en": "terrible",
-    "ja": "ひどい",
-    "mode": "spell"
-  },
-  {
-    "en": "test",
-    "ja": "テスト",
-    "mode": "spell"
-  },
-  {
     "en": "text",
     "ja": "本文",
-    "mode": "spell"
-  },
-  {
-    "en": "than",
-    "ja": "～より",
-    "mode": "spell"
-  },
-  {
-    "en": "thank",
-    "ja": "感謝する",
-    "mode": "spell"
-  },
-  {
-    "en": "that",
-    "ja": "あの",
-    "mode": "spell"
-  },
-  {
-    "en": "the",
-    "ja": "その",
-    "mode": "spell"
-  },
-  {
-    "en": "their",
-    "ja": "彼らの",
-    "mode": "spell"
-  },
-  {
-    "en": "them",
-    "ja": "彼らを",
-    "mode": "spell"
-  },
-  {
-    "en": "then",
-    "ja": "その時",
     "mode": "spell"
   },
   {
@@ -6115,38 +3935,13 @@
     "mode": "spell"
   },
   {
-    "en": "there",
-    "ja": "そこに",
-    "mode": "spell"
-  },
-  {
     "en": "therefore",
     "ja": "したがって",
     "mode": "spell"
   },
   {
-    "en": "thick",
-    "ja": "厚い",
-    "mode": "spell"
-  },
-  {
     "en": "thief",
     "ja": "泥棒",
-    "mode": "spell"
-  },
-  {
-    "en": "thin",
-    "ja": "薄い",
-    "mode": "spell"
-  },
-  {
-    "en": "thing",
-    "ja": "物",
-    "mode": "spell"
-  },
-  {
-    "en": "think",
-    "ja": "考える",
     "mode": "spell"
   },
   {
@@ -6160,18 +3955,8 @@
     "mode": "spell"
   },
   {
-    "en": "this",
-    "ja": "これ",
-    "mode": "spell"
-  },
-  {
     "en": "thorough",
     "ja": "徹底的な",
-    "mode": "spell"
-  },
-  {
-    "en": "those",
-    "ja": "あれら",
     "mode": "spell"
   },
   {
@@ -6200,23 +3985,8 @@
     "mode": "spell"
   },
   {
-    "en": "three",
-    "ja": "三",
-    "mode": "spell"
-  },
-  {
     "en": "throat",
     "ja": "のど",
-    "mode": "spell"
-  },
-  {
-    "en": "through",
-    "ja": "～を通って",
-    "mode": "spell"
-  },
-  {
-    "en": "throw",
-    "ja": "投げる",
     "mode": "spell"
   },
   {
@@ -6225,33 +3995,13 @@
     "mode": "spell"
   },
   {
-    "en": "Thursday",
-    "ja": "木曜日",
-    "mode": "spell"
-  },
-  {
-    "en": "ugly",
-    "ja": "醜い",
-    "mode": "spell"
-  },
-  {
     "en": "ultimate",
     "ja": "究極の",
     "mode": "spell"
   },
   {
-    "en": "umbrella",
-    "ja": "傘",
-    "mode": "spell"
-  },
-  {
     "en": "unable",
     "ja": "～できない",
-    "mode": "spell"
-  },
-  {
-    "en": "uncle",
-    "ja": "おじ",
     "mode": "spell"
   },
   {
@@ -6265,18 +4015,8 @@
     "mode": "spell"
   },
   {
-    "en": "under",
-    "ja": "～の下に",
-    "mode": "spell"
-  },
-  {
     "en": "undergo",
     "ja": "経験する",
-    "mode": "spell"
-  },
-  {
-    "en": "underline",
-    "ja": "下線を引く",
     "mode": "spell"
   },
   {
@@ -6415,11 +4155,6 @@
     "mode": "spell"
   },
   {
-    "en": "until",
-    "ja": "～まで",
-    "mode": "spell"
-  },
-  {
     "en": "unusual",
     "ja": "珍しい",
     "mode": "spell"
@@ -6427,11 +4162,6 @@
   {
     "en": "unwilling",
     "ja": "気が進まない",
-    "mode": "spell"
-  },
-  {
-    "en": "up",
-    "ja": "上へ",
     "mode": "spell"
   },
   {
@@ -6485,18 +4215,8 @@
     "mode": "spell"
   },
   {
-    "en": "us",
-    "ja": "私たちを",
-    "mode": "spell"
-  },
-  {
     "en": "usage",
     "ja": "使用",
-    "mode": "spell"
-  },
-  {
-    "en": "use",
-    "ja": "使う",
     "mode": "spell"
   },
   {
@@ -6520,11 +4240,6 @@
     "mode": "spell"
   },
   {
-    "en": "usually",
-    "ja": "普通は",
-    "mode": "spell"
-  },
-  {
     "en": "utility",
     "ja": "公共事業",
     "mode": "spell"
@@ -6537,11 +4252,6 @@
   {
     "en": "vacant",
     "ja": "空いている",
-    "mode": "spell"
-  },
-  {
-    "en": "vacation",
-    "ja": "休暇",
     "mode": "spell"
   },
   {
@@ -6620,11 +4330,6 @@
     "mode": "spell"
   },
   {
-    "en": "vegetable",
-    "ja": "野菜",
-    "mode": "spell"
-  },
-  {
     "en": "vegetarian",
     "ja": "菜食主義者",
     "mode": "spell"
@@ -6680,11 +4385,6 @@
     "mode": "spell"
   },
   {
-    "en": "very",
-    "ja": "非常に",
-    "mode": "spell"
-  },
-  {
     "en": "vessel",
     "ja": "船",
     "mode": "spell"
@@ -6722,11 +4422,6 @@
   {
     "en": "victory",
     "ja": "勝利",
-    "mode": "spell"
-  },
-  {
-    "en": "video",
-    "ja": "ビデオ",
     "mode": "spell"
   },
   {
@@ -6800,11 +4495,6 @@
     "mode": "spell"
   },
   {
-    "en": "visit",
-    "ja": "訪問する",
-    "mode": "spell"
-  },
-  {
     "en": "visual",
     "ja": "視覚の",
     "mode": "spell"
@@ -6840,48 +4530,8 @@
     "mode": "spell"
   },
   {
-    "en": "vote",
-    "ja": "投票する",
-    "mode": "spell"
-  },
-  {
     "en": "voyage",
     "ja": "航海",
-    "mode": "spell"
-  },
-  {
-    "en": "wait",
-    "ja": "待つ",
-    "mode": "spell"
-  },
-  {
-    "en": "wake",
-    "ja": "目覚める",
-    "mode": "spell"
-  },
-  {
-    "en": "walk",
-    "ja": "歩く",
-    "mode": "spell"
-  },
-  {
-    "en": "wall",
-    "ja": "壁",
-    "mode": "spell"
-  },
-  {
-    "en": "want",
-    "ja": "欲しい",
-    "mode": "spell"
-  },
-  {
-    "en": "war",
-    "ja": "戦争",
-    "mode": "spell"
-  },
-  {
-    "en": "warm",
-    "ja": "暖かい",
     "mode": "spell"
   },
   {
@@ -6890,33 +4540,13 @@
     "mode": "spell"
   },
   {
-    "en": "wash",
-    "ja": "洗う",
-    "mode": "spell"
-  },
-  {
     "en": "waste",
     "ja": "浪費する",
     "mode": "spell"
   },
   {
-    "en": "watch",
-    "ja": "見る",
-    "mode": "spell"
-  },
-  {
-    "en": "water",
-    "ja": "水",
-    "mode": "spell"
-  },
-  {
     "en": "wave",
     "ja": "波",
-    "mode": "spell"
-  },
-  {
-    "en": "way",
-    "ja": "方法",
     "mode": "spell"
   },
   {
@@ -6930,23 +4560,8 @@
     "mode": "spell"
   },
   {
-    "en": "wear",
-    "ja": "着る",
-    "mode": "spell"
-  },
-  {
-    "en": "weather",
-    "ja": "天気",
-    "mode": "spell"
-  },
-  {
     "en": "wedding",
     "ja": "結婚式",
-    "mode": "spell"
-  },
-  {
-    "en": "week",
-    "ja": "週",
     "mode": "spell"
   },
   {
@@ -6957,16 +4572,6 @@
   {
     "en": "weight",
     "ja": "重さ",
-    "mode": "spell"
-  },
-  {
-    "en": "welcome",
-    "ja": "歓迎する",
-    "mode": "spell"
-  },
-  {
-    "en": "well",
-    "ja": "上手に",
     "mode": "spell"
   },
   {
@@ -6985,33 +4590,8 @@
     "mode": "spell"
   },
   {
-    "en": "what",
-    "ja": "何",
-    "mode": "spell"
-  },
-  {
-    "en": "wheel",
-    "ja": "車輪",
-    "mode": "spell"
-  },
-  {
-    "en": "when",
-    "ja": "いつ",
-    "mode": "spell"
-  },
-  {
-    "en": "where",
-    "ja": "どこに",
-    "mode": "spell"
-  },
-  {
     "en": "whether",
     "ja": "～かどうか",
-    "mode": "spell"
-  },
-  {
-    "en": "which",
-    "ja": "どれ",
     "mode": "spell"
   },
   {
@@ -7025,23 +4605,8 @@
     "mode": "spell"
   },
   {
-    "en": "white",
-    "ja": "白い",
-    "mode": "spell"
-  },
-  {
-    "en": "who",
-    "ja": "誰",
-    "mode": "spell"
-  },
-  {
     "en": "whole",
     "ja": "全体の",
-    "mode": "spell"
-  },
-  {
-    "en": "why",
-    "ja": "なぜ",
     "mode": "spell"
   },
   {
@@ -7050,33 +4615,8 @@
     "mode": "spell"
   },
   {
-    "en": "wife",
-    "ja": "妻",
-    "mode": "spell"
-  },
-  {
     "en": "wild",
     "ja": "野生の",
-    "mode": "spell"
-  },
-  {
-    "en": "will",
-    "ja": "意思",
-    "mode": "spell"
-  },
-  {
-    "en": "win",
-    "ja": "勝つ",
-    "mode": "spell"
-  },
-  {
-    "en": "wind",
-    "ja": "風",
-    "mode": "spell"
-  },
-  {
-    "en": "window",
-    "ja": "窓",
     "mode": "spell"
   },
   {
@@ -7087,11 +4627,6 @@
   {
     "en": "wing",
     "ja": "翼",
-    "mode": "spell"
-  },
-  {
-    "en": "winter",
-    "ja": "冬",
     "mode": "spell"
   },
   {
@@ -7115,16 +4650,6 @@
     "mode": "choice"
   },
   {
-    "en": "wish",
-    "ja": "願う",
-    "mode": "spell"
-  },
-  {
-    "en": "with",
-    "ja": "～とともに",
-    "mode": "spell"
-  },
-  {
     "en": "within",
     "ja": "～の内側に",
     "mode": "spell"
@@ -7137,11 +4662,6 @@
   {
     "en": "wolf",
     "ja": "オオカミ",
-    "mode": "spell"
-  },
-  {
-    "en": "woman",
-    "ja": "女性",
     "mode": "spell"
   },
   {
@@ -7195,11 +4715,6 @@
     "mode": "spell"
   },
   {
-    "en": "Xmas",
-    "ja": "クリスマス",
-    "mode": "spell"
-  },
-  {
     "en": "xylem",
     "ja": "木部",
     "mode": "spell"
@@ -7222,11 +4737,6 @@
   {
     "en": "yankee",
     "ja": "ヤンキー",
-    "mode": "spell"
-  },
-  {
-    "en": "yard",
-    "ja": "庭",
     "mode": "spell"
   },
   {
@@ -7260,11 +4770,6 @@
     "mode": "spell"
   },
   {
-    "en": "year",
-    "ja": "年",
-    "mode": "spell"
-  },
-  {
     "en": "year-end",
     "ja": "年末の",
     "mode": "spell"
@@ -7282,11 +4787,6 @@
   {
     "en": "yearlong",
     "ja": "一年間の",
-    "mode": "spell"
-  },
-  {
-    "en": "yearly",
-    "ja": "毎年の",
     "mode": "spell"
   },
   {
@@ -7315,16 +4815,6 @@
     "mode": "spell"
   },
   {
-    "en": "yellow",
-    "ja": "黄色い",
-    "mode": "spell"
-  },
-  {
-    "en": "yellowed",
-    "ja": "黄ばんだ",
-    "mode": "spell"
-  },
-  {
     "en": "yellowish",
     "ja": "黄色がかった",
     "mode": "spell"
@@ -7335,23 +4825,8 @@
     "mode": "spell"
   },
   {
-    "en": "yes",
-    "ja": "はい",
-    "mode": "spell"
-  },
-  {
-    "en": "yesterday",
-    "ja": "昨日",
-    "mode": "spell"
-  },
-  {
     "en": "yesteryear",
     "ja": "過ぎ去った年",
-    "mode": "spell"
-  },
-  {
-    "en": "yet",
-    "ja": "まだ",
     "mode": "spell"
   },
   {
@@ -7367,11 +4842,6 @@
   {
     "en": "yoga",
     "ja": "ヨガ",
-    "mode": "spell"
-  },
-  {
-    "en": "yogurt",
-    "ja": "ヨーグルト",
     "mode": "spell"
   },
   {
@@ -7395,26 +4865,6 @@
     "mode": "spell"
   },
   {
-    "en": "you",
-    "ja": "あなた",
-    "mode": "spell"
-  },
-  {
-    "en": "young",
-    "ja": "若い",
-    "mode": "spell"
-  },
-  {
-    "en": "younger",
-    "ja": "より若い",
-    "mode": "spell"
-  },
-  {
-    "en": "youngest",
-    "ja": "最も若い",
-    "mode": "spell"
-  },
-  {
     "en": "youngish",
     "ja": "若そうな",
     "mode": "spell"
@@ -7422,21 +4872,6 @@
   {
     "en": "youngster",
     "ja": "若者",
-    "mode": "spell"
-  },
-  {
-    "en": "your",
-    "ja": "あなたの",
-    "mode": "spell"
-  },
-  {
-    "en": "yours",
-    "ja": "あなたのもの",
-    "mode": "spell"
-  },
-  {
-    "en": "yourself",
-    "ja": "あなた自身",
     "mode": "spell"
   },
   {
@@ -7500,11 +4935,6 @@
     "mode": "spell"
   },
   {
-    "en": "zero",
-    "ja": "ゼロ",
-    "mode": "spell"
-  },
-  {
     "en": "zest",
     "ja": "熱意",
     "mode": "spell"
@@ -7562,11 +4992,6 @@
   {
     "en": "zone",
     "ja": "地域",
-    "mode": "spell"
-  },
-  {
-    "en": "zoo",
-    "ja": "動物園",
     "mode": "spell"
   },
   {
