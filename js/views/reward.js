@@ -2,8 +2,8 @@
 import { state } from "../state.js";
 import { claimMission, grantMilestones } from "../data.js";
 import {
-  MAP_SIZE, REWARD_INTERVAL, GOAL_TICKETS, GOAL_FALLBACK_SCORE,
-  currentProgress, missionList, squareReward, rewardText
+  MAP_SIZE, REWARD_INTERVAL, POST_GOAL_INTERVAL, GOAL_TICKETS, GOAL_FALLBACK_SCORE,
+  currentProgress, missionList, squareReward, rewardText, postGoalSteps
 } from "../rewards.js";
 import { $, $$, esc, fmt, icon, toast, busy, onActions, setSegment } from "../ui.js";
 
@@ -50,7 +50,7 @@ function mount(root) {
           <li>1問あたりの解答時間：5秒以内で+3／8秒以内で+2／12秒以内で+1</li>
           <li>5問を基準に、問題数に応じて増減します（最大4倍）</li>
         </ul>
-        <p class="muted">マスの報酬は通過した時点で自動で受け取ります。毎月1日に最初のマスに戻ります。</p>
+        <p class="muted">マスの報酬は通過した時点で自動で受け取ります。ゴール後は累計${POST_GOAL_INTERVAL}マス進むごとにチケット1枚がもらえます（端数はその月の中で持ち越し）。毎月1日に最初のマスに戻ります。</p>
       </details>
     </div>`;
 
@@ -119,7 +119,9 @@ function update(root) {
   $("#map-bar", root).value = map.pos;
   let next = map.pos + 1;
   while (next < MAP_SIZE && !squareReward(next)) next++;
-  $("#map-next", root).textContent = map.pos >= MAP_SIZE ? "今月はゴールしました。"
+  const post = postGoalSteps(map);
+  $("#map-next", root).textContent = map.pos >= MAP_SIZE
+    ? `今月はゴールしました。ゴール後 ${post} マス、次のチケットまであと${POST_GOAL_INTERVAL - (post % POST_GOAL_INTERVAL)}マス（${POST_GOAL_INTERVAL}マスごとにチケット1枚）`
     : next === MAP_SIZE ? `ゴールまであと${MAP_SIZE - map.pos}マス`
     : `次の報酬まであと${next - map.pos}マス（${rewardText(squareReward(next))}）`;
 
@@ -129,7 +131,7 @@ function update(root) {
       <p class="good">${item ? `「${esc(item.name)}」と` : ""}${rewardText(map.goal)}</p>` : `
       <h2>ゴール報酬</h2>
       <p>持っていないテーマか称号を1つランダムで獲得＋チケット${GOAL_TICKETS}枚</p>
-      <p class="muted">限定テーマ・行動報酬の称号は対象外です。対象をすべて持っている場合は、代わりに${fmt(GOAL_FALLBACK_SCORE)}ptがもらえます。</p>`;
+      <p class="muted">限定テーマ・行動報酬の称号は対象外です。対象をすべて持っている場合は、代わりに${fmt(GOAL_FALLBACK_SCORE)}ptがもらえます。ゴール後は累計${POST_GOAL_INTERVAL}マス進むごとにチケット1枚がもらえます。</p>`;
 
   const key = `${map.month}:${map.pos}`;
   if (drawnMap !== key) {

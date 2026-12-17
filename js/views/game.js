@@ -267,6 +267,7 @@ function showProgress(g) {
     <p>${head}</p>
     ${r.steps ? `<p class="muted">正答率で${r.base}、スピードで+${r.speed}（5問あたり）</p>` : ""}
     ${r.goal ? `<p class="good">ゴール！ ${goalItem ? `「${esc(goalItem.name)}」と` : ""}${rewardText(r.goal)}を獲得しました</p>` : ""}
+    ${r.postGoal ? `<p class="${r.postGoal.tickets ? "good" : "muted"}">ゴール後累計 ${r.postGoal.total} マス${r.postGoal.tickets ? `、チケット${r.postGoal.tickets}枚獲得` : ""}（次のチケットまであと${r.postGoal.nextIn}マス）</p>` : ""}
     ${r.squares.length ? `<p class="good">マス報酬：${rewardText({
       tickets: r.squares.reduce((s, x) => s + (x.tickets || 0), 0),
       score: r.squares.reduce((s, x) => s + (x.score || 0), 0)

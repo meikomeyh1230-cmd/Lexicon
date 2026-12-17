@@ -85,6 +85,7 @@ export const isClear = (correct, total) => total > 0 && correct / total >= CLEAR
 
 export const MAP_SIZE = 1000;
 export const REWARD_INTERVAL = 5;
+export const POST_GOAL_INTERVAL = 5; // ゴール後は累計このマス数ごとにチケット1枚
 export const GOAL_TICKETS = 10;
 export const GOAL_FALLBACK_SCORE = 5000; // 未所持のアイテムがないときの代わり
 
@@ -134,6 +135,10 @@ export function currentProgress(profile, now = new Date()) {
     map: { month: keys.month, pos: Math.min(MAP_SIZE, count(map.pos)), goal: map.goal || null }
   };
 }
+
+// ゴール後に進んだ累計マス数。goal オブジェクトの中に持たせることで、
+// この項目を知らない古いクライアントが進行状況を書き戻しても消えない
+export const postGoalSteps = map => count(map?.goal?.postGoal);
 
 export function missionList(profile, scope, now = new Date()) {
   const { missions } = currentProgress(profile, now);
@@ -319,7 +324,8 @@ export function applyPlay(profile, { mode, correct, total, seconds }, items, now
 
   const detail = mapSteps(correct, total, seconds);
   const from = map.pos;
-  const to = Math.min(MAP_SIZE, from + detail.steps);
+  const rawTo = from + detail.steps;
+  const to = Math.min(MAP_SIZE, rawTo);
   map.pos = to;
 
   let tickets = 0, score = 0;
@@ -345,6 +351,23 @@ export function applyPlay(profile, { mode, correct, total, seconds }, items, now
     score += goal.score;
   }
 
+  // ゴール後の余りマス（ゴールした回の超過分も含む）は累計し、
+  // POST_GOAL_INTERVAL マスごとにチケット1枚。端数はその月の中で持ち越す
+  let postGoal = null;
+  const excess = Math.max(0, rawTo - MAP_SIZE);
+  if (excess > 0 && map.goal) {
+    const before = postGoalSteps(map);
+    const totalPost = before + excess;
+    const postTickets =
+      Math.floor(totalPost / POST_GOAL_INTERVAL) - Math.floor(before / POST_GOAL_INTERVAL);
+    map.goal = { ...map.goal, postGoal: totalPost };
+    tickets += postTickets;
+    postGoal = {
+      steps: excess, total: totalPost, tickets: postTickets,
+      nextIn: POST_GOAL_INTERVAL - (totalPost % POST_GOAL_INTERVAL)
+    };
+  }
+
   return {
     patch: {
       missions, map,
@@ -353,6 +376,6 @@ export function applyPlay(profile, { mode, correct, total, seconds }, items, now
       ...monthlyPatch(profile, score, now),
       ownedItems: owned
     },
-    result: { ...detail, steps: to - from, from, to, squares, goal, tickets, score }
+    result: { ...detail, steps: detail.steps, from, to, squares, goal, postGoal, tickets, score }
   };
 }
