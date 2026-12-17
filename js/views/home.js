@@ -1,6 +1,7 @@
 // ホーム：遊び方を選ぶ
 import { state, folderWords, prefs } from "../state.js";
 import { loadSystemWords } from "../data.js";
+import { isTicketEventActive } from "../logic.js";
 import { nameBand, titleBand } from "../theme.js";
 import { $, esc, fmt, onActions, setSegment, toast } from "../ui.js";
 import { startGame } from "./game.js";
@@ -15,7 +16,7 @@ function mount(root) {
 
     <section class="card ringed study">
       <h2>単語学習</h2>
-      <p>4択とスペル入力の5問。3問以上正解でガチャチケットが1枚もらえます。</p>
+      <p id="study-desc">4択とスペル入力の5問。3問以上正解でガチャチケットが1枚もらえます。</p>
       <button class="btn btn-primary btn-big" data-action="study" data-play>学習をはじめる</button>
     </section>
 
@@ -84,6 +85,11 @@ function update(root) {
       <div><dt>今月のスコア</dt><dd>${fmt(p.monthlyScore)}</dd></div>
       <div><dt>クリア</dt><dd>${fmt(p.clears)}</dd></div>
     </dl>`;
+
+  const studyDesc = $("#study-desc", root);
+  if (studyDesc) studyDesc.textContent = isTicketEventActive()
+    ? "4択とスペル入力の5問。3問以上正解でガチャチケット1枚、全問正解ならイベントボーナスで2枚もらえます（1月5日まで）。"
+    : "4択とスペル入力の5問。3問以上正解でガチャチケットが1枚もらえます。";
 
   const hasWords = state.words.some(w => w.en && w.ja);
   const notice = $("#home-notice", root);

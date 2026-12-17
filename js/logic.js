@@ -42,10 +42,22 @@ export function pickQuestions(count, pool, fallbackWords, { spellAll = false } =
 export const normalizeAnswer = text =>
   String(text ?? "").normalize("NFKC").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim().toLowerCase();
 
+// 期間限定イベント「全問正解ボーナス」：単語学習（5問）で全問正解するとチケット2枚。
+// システム英単語は問題数を選べるため対象外。期間は日本時間で固定し、終了後は自動で通常に戻る
+export const TICKET_EVENT = {
+  name: "全問正解ボーナス",
+  startAt: "2026-12-18T00:00:00+09:00",
+  endAt: "2027-01-05T23:59:59+09:00"
+};
+export const isTicketEventActive = (now = new Date()) =>
+  new Date(TICKET_EVENT.startAt) <= now && now <= new Date(TICKET_EVENT.endAt);
+
 // 学習・システム英単語の報酬
-export function clearReward(mode, correct, total) {
+export function clearReward(mode, correct, total, now = new Date()) {
   const need = mode === "study" ? 3 : Math.ceil(total * 0.6);
-  return { score: correct * 50, ticket: correct >= need ? 1 : 0, need };
+  const perfectBonus = mode === "study" && total > 0 && correct === total && isTicketEventActive(now);
+  const ticket = correct < need ? 0 : perfectBonus ? 2 : 1;
+  return { score: correct * 50, ticket, need, perfectBonus };
 }
 
 export function battleScore(correct, total, seconds) {

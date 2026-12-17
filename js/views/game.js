@@ -284,7 +284,7 @@ function showResult(g) {
       <h1>${g.mode === "study" ? "学習完了" : esc(g.folderName)}</h1>
       <div class="big-score">${g.correct}<small>/ ${total} 問正解</small></div>
       <p>スコア <strong>+${fmt(g.score)} pt</strong></p>
-      <p class="${g.ticket ? "good" : "muted"}">${g.ticket ? "ガチャチケットを1枚獲得しました" : `あと${g.need - g.correct}問正解でチケットがもらえました`}</p>`;
+      <p class="${g.ticket ? "good" : "muted"}">${g.ticket ? `ガチャチケットを${g.ticket}枚獲得しました${g.perfectBonus ? "（全問正解ボーナス）" : ""}` : `あと${g.need - g.correct}問正解でチケットがもらえました`}</p>`;
   rootEl.innerHTML = `
     <div class="card ringed result">${head}<p class="muted" id="save-status" role="status">${esc(g.status || "")}</p></div>
     <section class="panel map-progress" id="map-progress" aria-live="polite" hidden></section>
