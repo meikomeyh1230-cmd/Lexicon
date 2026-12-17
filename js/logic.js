@@ -73,10 +73,19 @@ export function specialThemeForEvent(ev, items) {
   return items.find(i => i.id === ev.specialThemeId && i.limitedOnly) || null;
 }
 
-// ガチャ排出対象：行動報酬（rewardOnly）と管理者専用（adminOnly）以外すべて。
-// 限定テーマ（limitedOnly）も含める。これにより存在する全てのURが候補に入る
-export const gachaPool = items => items.filter(i => !i.rewardOnly && !i.adminOnly);
-export const urPool = items => gachaPool(items).filter(i => titleRarityOf(i) === "UR");
+// ガチャ排出対象：行動報酬（rewardOnly）と管理者専用（adminOnly）以外。
+// 限定テーマ（limitedOnly）は通常ガチャでは排出されず、
+// そのテーマをピックアップした期間限定ガチャでのみ排出される
+// （他の限定テーマも、その限定ガチャには混ざらない）
+export function gachaPool(items, event = null) {
+  const pickup = event ? specialThemeForEvent(event, items) : null;
+  return items.filter(i =>
+    !i.rewardOnly && !i.adminOnly && (!i.limitedOnly || i.id === pickup?.id));
+}
+// コレクション表示用：限定テーマも含めた全収集対象（行動報酬・管理者専用は除く）
+export const collectionPool = items => items.filter(i => !i.rewardOnly && !i.adminOnly);
+export const urPool = (items, event = null) =>
+  gachaPool(items, event).filter(i => titleRarityOf(i) === "UR");
 export const UR_TOTAL_RATE = 0.01;   // UR全体で合計1%
 export const PICKUP_RATE = 0.005;    // ピックアップ指定URは0.5%
 
@@ -84,7 +93,7 @@ export const PICKUP_RATE = 0.005;    // ピックアップ指定URは0.5%
 // 残りはUR以外の既存の重み配分を 99% に比例調整する
 export function gachaOdds(items, event = null) {
   const odds = new Map();
-  const pool = gachaPool(items);
+  const pool = gachaPool(items, event);
   const urs = pool.filter(i => titleRarityOf(i) === "UR");
   const others = pool.filter(i => titleRarityOf(i) !== "UR");
   const pickup = event ? specialThemeForEvent(event, items) : null;
@@ -109,7 +118,7 @@ export function gachaOdds(items, event = null) {
 // UR全体1%（ピックアップ指定があればそのURが0.5%、残り0.5%を他の全URで均等）、
 // それ以外は既存の重み配分を比例調整して抽選する
 export function drawGachaItem(items, event, random = Math.random) {
-  const pool = gachaPool(items);
+  const pool = gachaPool(items, event);
   if (!pool.length) return { item: null, special: false };
   const odds = gachaOdds(items, event);
   let roll = random();

@@ -1,6 +1,6 @@
 // ガチャ画面：チケットでアイテムを引く
 import { state, ownedIds } from "../state.js";
-import { activeGachaEvents, specialThemeForEvent, gachaPool, gachaOdds } from "../logic.js";
+import { activeGachaEvents, specialThemeForEvent, gachaPool, collectionPool, gachaOdds } from "../logic.js";
 import { $, $$, esc, fmt, onActions } from "../ui.js";
 import { startDraw, isPulling, resetDraw } from "./draw.js";
 
@@ -29,7 +29,7 @@ function mount(root) {
         <details>
           <summary>提供割合（通常ガチャ）</summary>
           <ul class="rows" id="odds"></ul>
-          <p class="muted">行動報酬の称号と管理者専用称号はガチャでは出ません。URは全種類合計で1%です。</p>
+          <p class="muted">限定テーマは通常ガチャでは出ず、期間限定ガチャでのみ排出されます。行動報酬の称号と管理者専用称号もガチャでは出ません。URは合計で1%です。</p>
         </details>
       </section>
     </div>`;
@@ -72,14 +72,17 @@ function update(root) {
   const earn = $("#earn", root);
   if (earn) earn.hidden = tickets > 0;
 
+  // 提供割合は通常ガチャの排出対象（限定テーマは含まない）、
+  // コレクションの分母は限定テーマも含めた全収集対象
   const pool = gachaPool(state.items);
+  const collection = collectionPool(state.items);
   const owned = ownedIds();
-  const have = pool.filter(i => owned.has(i.id)).length;
+  const have = collection.filter(i => owned.has(i.id)).length;
   const odds = gachaOdds(state.items, null);
   const col = $("#collection", root);
-  if (col) col.textContent = ready ? `集めたアイテム ${have} / ${pool.length}` : "";
+  if (col) col.textContent = ready ? `集めたアイテム ${have} / ${collection.length}` : "";
   const bar = $("#collection-bar", root);
-  if (bar) { bar.max = pool.length || 1; bar.value = have; }
+  if (bar) { bar.max = collection.length || 1; bar.value = have; }
   const oddsEl = $("#odds", root);
   if (oddsEl) oddsEl.innerHTML = [...pool].sort((a, b) => (odds.get(b.id) || 0) - (odds.get(a.id) || 0)).map(i => `
     <li>

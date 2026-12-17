@@ -501,6 +501,25 @@
     }
   },
   {
+    "id": "theme_christmas",
+    "type": "theme",
+    "theme": "christmas",
+    "name": "聖夜のステンドグラステーマ（限定）",
+    "rarity": "UR",
+    "limitedOnly": true,
+    "special": true,
+    "colors": {
+      "bg": "#071a12",
+      "surface": "#0d2b1d",
+      "surfaceAlt": "#123824",
+      "text": "#fef9ec",
+      "muted": "#a7c4b5",
+      "accent": "#dc2626",
+      "accentText": "#ffffff",
+      "border": "#b45309"
+    }
+  },
+  {
     "id": "theme_obsidian",
     "type": "theme",
     "theme": "theme_obsidian",

@@ -194,6 +194,7 @@
 .plate-momiji { --pl-fg: #431407; --pl-ts: 0 1px 0 rgba(255, 255, 255, .7); --pl-glow: rgba(234, 88, 12, .8); --pl-in1: #fff7ed; --pl-in2: #fdba74; --pl-edge: #dc2626, #f97316, #fbbf24, #b91c1c, #dc2626; --pl-icon: "🍁"; }
 .plate-snowfield { --pl-fg: #082f49; --pl-ts: 0 1px 0 rgba(255, 255, 255, .9); --pl-glow: rgba(56, 189, 248, .85); --pl-in1: #ffffff; --pl-in2: #bae6fd; --pl-edge: #38bdf8, #e0f2fe, #7dd3fc, #fff, #38bdf8; --pl-icon: "❄"; --pl-ic: #0284c7; }
 .plate-stardust { --pl-fg: #f5f3ff; --pl-glow: rgba(251, 191, 36, .8); --pl-in1: #150a2e; --pl-in2: #2a1b52; --pl-edge: #fbbf24, #c4b5fd, #f472b6, #fde68a, #fbbf24; --pl-icon: "★"; --pl-ic: #fde68a; }
+.plate-christmas { --pl-fg: #fef9ec; --pl-glow: rgba(220, 38, 38, .8); --pl-in1: #071a12; --pl-in2: #123824; --pl-edge: #dc2626, #fbbf24, #16a34a, #fff7cc, #dc2626; --pl-icon: "🎄"; }
 .plate-theme_obsidian { --pl-fg: #f4f4f5; --pl-glow: rgba(201, 162, 39, .8); --pl-in1: #0b0b10; --pl-in2: #22222e; --pl-edge: #c9a227, #fff2b3, #7a5f0a, #e9d27a, #c9a227; --pl-icon: "◆"; --pl-ic: #e9d27a; }
 .plate-theme_midnight_rose { --pl-fg: #ffe4e6; --pl-glow: rgba(225, 29, 72, .85); --pl-in1: #2a0d18; --pl-in2: #4a1226; --pl-edge: #e11d48, #fb7185, #881337, #f43f5e, #e11d48; --pl-icon: "❧"; --pl-ic: #fb7185; }
 .plate-theme_royal_sapphire { --pl-fg: #eaf2ff; --pl-glow: rgba(212, 175, 55, .75); --pl-in1: #0a1635; --pl-in2: #16295a; --pl-edge: #d4af37, #60a5fa, #fde68a, #1d4ed8, #d4af37; --pl-icon: "◈"; --pl-ic: #fde68a; }
@@ -283,3 +284,15 @@
   box-shadow: 0 0 40px 12px rgba(192, 203, 232, .6), 0 0 120px 50px rgba(138, 160, 207, .3); animation: moon 7s ease-in-out infinite alternate;
 }
 @keyframes moon { from { filter: brightness(.88); transform: translateY(0); } to { filter: brightness(1.12); transform: translateY(8px); } }
+
+/* 聖夜のステンドグラス：イルミネーションの光が点滅する（赤・金・緑・青の4色が順に並ぶ） */
+.fx-light {
+  left: calc(var(--x) * 100%); top: calc(var(--y) * 100%);
+  width: calc(5px + var(--r) * 7px); height: calc(5px + var(--r) * 7px); border-radius: 50%;
+  background: #f87171; box-shadow: 0 0 10px 3px currentColor; color: #f87171;
+  animation: light-blink calc(1.4s + var(--r) * 2.2s) ease-in-out calc(var(--x) * -3s) infinite alternate;
+}
+.fx-light:nth-child(4n+2) { background: #fbbf24; color: #fbbf24; }
+.fx-light:nth-child(4n+3) { background: #4ade80; color: #4ade80; }
+.fx-light:nth-child(4n) { background: #60a5fa; color: #60a5fa; }
+@keyframes light-blink { from { opacity: .15; transform: scale(.7); } to { opacity: 1; transform: scale(1.2); } }

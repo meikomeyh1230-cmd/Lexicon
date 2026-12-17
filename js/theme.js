@@ -41,6 +41,7 @@ const LIMITED = {
   momiji: { x: true, fx: { leaf: 24, ray: 1 }, vars: { "--lf1": "#dc2626", "--lf2": "#f59e0b", "--ray": "rgba(249, 115, 22, .22)" } },
   snowfield: { x: true, fx: { snow: 70, star: 12 }, vars: { "--fx3": "#7dd3fc" } },
   stardust: { x: true, fx: { star: 90, meteor: 4, spark: 14 }, vars: { "--fx3": "#fbbf24", "--sp1": "#fff7cc", "--sp2": "#fbbf24", "--sp3": "#a855f7" } },
+  christmas: { x: true, fx: { snow: 50, spark: 20, light: 36 }, vars: { "--fx3": "#fbbf24", "--sp1": "#fff7cc", "--sp2": "#fbbf24", "--sp3": "#b45309" } },
   theme_obsidian: { x: true, fx: { ray: 1, spark: 16, glint: 14 }, vars: { "--ray": "rgba(201, 162, 39, .2)", "--sp1": "#fff2b3", "--sp2": "#c9a227", "--sp3": "#7a5f0a" } },
   theme_midnight_rose: { x: true, fx: { petal: 18, ribbon: 2, star: 10 }, vars: { "--pt1": "#fda4af", "--pt2": "#be123c", "--fx1": "#e11d48", "--fx2": "#9f1239", "--fx3": "#fb7185" } },
   theme_royal_sapphire: { x: true, fx: { nebula: 1, star: 60, meteor: 2, glint: 10 }, vars: { "--n1": "#1d4ed8", "--n2": "#d4af37", "--n3": "#1e3a8a", "--fx3": "#93c5fd" } },
